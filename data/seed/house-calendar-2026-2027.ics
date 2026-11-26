@@ -1,0 +1,821 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Article I//Member and Family Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Article I - Member and family calendar
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:article-i-retreat-20261209@article-i-retreat
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:4
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261213
+SUMMARY:Article I Retreat
+DESCRIPTION:Arrival and opening dinner Wednesday\, December 9. Governing an
+ d family programming December 10–11\, including dedicated programming fo
+ r Senators-elect. December 12 is a travel day with time to enjoy the groun
+ ds before departure. Retreat nights: December 9\, 10\, and 11. A nonpartis
+ an retreat for House Members-elect and Senators-elect who are new to Congr
+ ess\, with programming for spouses\, partners\, and children. Travel to Wa
+ shington\, lodging\, and retreat meals are covered for you and your family
+ . About 45 minutes from downtown DC. Exact location and booking instructio
+ ns follow RSVP confirmation. Please RSVP by December 3 at https://articlei
+ .us/register
+URL:https://articlei.us/schedule
+CATEGORIES:RETREAT
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Washington\, DC region — exact location shared upon RSVP confirm
+ ation
+END:VEVENT
+BEGIN:VEVENT
+UID:house-holiday-2027-01-01@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Federal holiday date as marked on the supplied 2027 House calen
+ dar. Observed office-closure dates may differ\, especially for weekend hol
+ idays. Consult your office’s schedule.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOLIDAYS
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-01-03@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270108
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-01-11@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270115
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-holiday-2027-01-18@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Martin Luther King Jr. Day
+DESCRIPTION:Federal holiday date as marked on the supplied 2027 House calen
+ dar. Observed office-closure dates may differ\, especially for weekend hol
+ idays. Consult your office’s schedule.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOLIDAYS
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-01-25@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270129
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-02-02@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270206
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-02-08@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270212
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-holiday-2027-02-15@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Washington’s Birthday
+DESCRIPTION:Federal holiday date as marked on the supplied 2027 House calen
+ dar. Observed office-closure dates may differ\, especially for weekend hol
+ idays. Consult your office’s schedule.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOLIDAYS
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-02-22@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270226
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-03-01@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-03-09@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-03-16@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-04-06@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-04-12@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-04-26@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-05-03@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-05-10@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270514
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-05-17@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270521
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-05-24@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-holiday-2027-05-31@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Memorial Day
+DESCRIPTION:Federal holiday date as marked on the supplied 2027 House calen
+ dar. Observed office-closure dates may differ\, especially for weekend hol
+ idays. Consult your office’s schedule.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOLIDAYS
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-06-08@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270612
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-06-14@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270618
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-holiday-2027-06-19@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Juneteenth
+DESCRIPTION:Federal holiday date as marked on the supplied 2027 House calen
+ dar. Observed office-closure dates may differ\, especially for weekend hol
+ idays. Consult your office’s schedule.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOLIDAYS
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-06-22@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270626
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-holiday-2027-07-04@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Independence Day
+DESCRIPTION:Federal holiday date as marked on the supplied 2027 House calen
+ dar. Observed office-closure dates may differ\, especially for weekend hol
+ idays. Consult your office’s schedule.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOLIDAYS
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-07-13@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270717
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-07-19@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270723
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-07-26@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270730
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-holiday-2027-09-06@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labor Day
+DESCRIPTION:Federal holiday date as marked on the supplied 2027 House calen
+ dar. Observed office-closure dates may differ\, especially for weekend hol
+ idays. Consult your office’s schedule.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOLIDAYS
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-09-07@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270911
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-09-13@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270917
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-09-21@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-09-27@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-holiday-2027-10-11@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Columbus Day
+DESCRIPTION:Federal holiday date as marked on the supplied 2027 House calen
+ dar. Observed office-closure dates may differ\, especially for weekend hol
+ idays. Consult your office’s schedule.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOLIDAYS
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-10-12@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-10-19@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271023
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-10-25@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271029
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-11-08@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271111
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-holiday-2027-11-11@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Veterans Day
+DESCRIPTION:Federal holiday date as marked on the supplied 2027 House calen
+ dar. Observed office-closure dates may differ\, especially for weekend hol
+ idays. Consult your office’s schedule.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOLIDAYS
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-11-15@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-holiday-2027-11-25@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Thanksgiving Day
+DESCRIPTION:Federal holiday date as marked on the supplied 2027 House calen
+ dar. Observed office-closure dates may differ\, especially for weekend hol
+ idays. Consult your office’s schedule.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOLIDAYS
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-11-30@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271204
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-12-06@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271210
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-votes-2027-12-13@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271217
+SUMMARY:House votes scheduled
+DESCRIPTION:Transcribed from the calendar image supplied by the Article I t
+ eam on November 20\, 2026. Voting dates are subject to change. All-day pla
+ nning dates\; floor times are not specified. Check the latest House schedu
+ le before making travel plans.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOUSE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:U.S. House of Representatives\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:house-holiday-2027-12-25@articlei.us
+DTSTAMP:20261120T120000Z
+LAST-MODIFIED:20261120T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Federal holiday date as marked on the supplied 2027 House calen
+ dar. Observed office-closure dates may differ\, especially for weekend hol
+ idays. Consult your office’s schedule.
+URL:https://articlei.us/calendars/2027-house-voting-calendar.png
+CATEGORIES:HOLIDAYS
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
