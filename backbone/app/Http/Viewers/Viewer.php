@@ -2,6 +2,7 @@
 
 namespace App\Http\Viewers;
 
+use App\Ledger\BranchClock;
 use App\Ledger\LedgerEvent;
 use App\Ledger\Store;
 use App\Ledger\Visibility;
@@ -30,9 +31,10 @@ class Viewer
             return [];
         }
 
-        return $this->offices[$branch] ??= DB::connection('house')->table('role_terms')
-            ->where('branch', $branch)->where('person_id', $this->personId)->whereNull('ends_at')
-            ->distinct()->pluck('office_id')->all();
+        return $this->offices[$branch] ??= BranchClock::current(
+            DB::connection('house')->table('role_terms')->where('branch', $branch)->where('person_id', $this->personId),
+            $branch,
+        )->distinct()->pluck('office_id')->all();
     }
 
     public function canReadStore(Store $store, string $branch): bool

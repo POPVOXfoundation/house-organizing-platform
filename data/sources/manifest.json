@@ -1,0 +1,84 @@
+{
+ "note": "Raw downloads are kept in sources/raw/ and are not committed. Each entry records where the file came from, when, and its SHA-256 hash, so the seed files can be rebuilt and checked.",
+ "sources": {
+  "wiki-2026-house.json": {
+   "title": "2026 United States House of Representatives elections (Wikipedia; results cite AP)",
+   "url": "https://en.wikipedia.org/w/api.php?action=parse&page=2026_United_States_House_of_Representatives_elections&prop=wikitext&format=json&formatversion=2",
+   "retrieved_at": "2026-11-26",
+   "license": "CC BY-SA 4.0 (article text); facts reused with attribution",
+   "kind": "secondary",
+   "sha256": "dba25455bfbd7768df7460471c960b1315863e53ed05025a0e7f22532dd6b0f6",
+   "bytes": 472272
+  },
+  "parsed-2026.json": {
+   "title": "Derived: one record per district, parsed by scripts/parse_wiki_results.py",
+   "derived_from": "wiki-2026-house.json",
+   "kind": "derived",
+   "sha256": "d089fc3945ebd65425fdd9543d2e2831380c7e74ff7122660009afc97c25c798",
+   "bytes": 248229
+  },
+  "popvox-members.json": {
+   "title": "POPVOX members API (CongressLink)",
+   "url": "https://popvox.com/api/members",
+   "retrieved_at": "2026-11-26",
+   "kind": "primary-compilation",
+   "sha256": "7ede6243074adcf3e38b24c25241baf77d8f8630418556a472a28459c47bacca",
+   "bytes": 1020115
+  },
+  "legislators-current.json": {
+   "title": "unitedstates/congress-legislators: current legislators",
+   "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
+   "retrieved_at": "2026-11-26",
+   "license": "CC0 public domain",
+   "kind": "open-data",
+   "sha256": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
+   "bytes": 1469059
+  },
+  "legislators-social-media.json": {
+   "title": "unitedstates/congress-legislators: official social media accounts",
+   "url": "https://unitedstates.github.io/congress-legislators/legislators-social-media.json",
+   "retrieved_at": "2026-11-26",
+   "license": "CC0 public domain",
+   "kind": "open-data",
+   "sha256": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
+   "bytes": 143981
+  },
+  "committees-current.json": {
+   "title": "unitedstates/congress-legislators: current committees and subcommittees",
+   "url": "https://unitedstates.github.io/congress-legislators/committees-current.json",
+   "retrieved_at": "2026-11-26",
+   "license": "CC0 public domain",
+   "kind": "open-data",
+   "sha256": "640ab5c262dd47b462f3a781d07dc417db8606a324f3b0a5422e7629c38e34ec",
+   "bytes": 74732
+  },
+  "committee-membership-current.json": {
+   "title": "unitedstates/congress-legislators: committee membership (used for cross-checking)",
+   "url": "https://unitedstates.github.io/congress-legislators/committee-membership-current.json",
+   "retrieved_at": "2026-11-26",
+   "license": "CC0 public domain",
+   "kind": "open-data",
+   "sha256": "b478738edf3b3b13bfa4057a1e04e8ea1f53d4e1f7adaf8f446db20102c22b2c",
+   "bytes": 480243
+  },
+  "hman-119-pg463.htm": {
+   "title": "Constitution, Jefferson's Manual, and the Rules of the House, 119th Congress (H. Doc. 118-187), Rule X",
+   "url": "https://www.govinfo.gov/content/pkg/HMAN-119/html/HMAN-119-pg463.htm",
+   "retrieved_at": "2026-11-26",
+   "license": "U.S. Government work",
+   "kind": "primary",
+   "sha256": "91b63ced0e26cfa0d26f2bba95b7d996ebafa9a65c9e0cddea70bfc2aa77f29a",
+   "bytes": 271063
+  },
+  "legislators-historical.json": {
+   "title": "unitedstates/congress-legislators: historical legislators (to recognize former Members returning)",
+   "url": "https://unitedstates.github.io/congress-legislators/legislators-historical.json",
+   "retrieved_at": "2026-11-26",
+   "license": "CC0 public domain",
+   "kind": "open-data",
+   "sha256": "25187633f3215a096fe9d14d8a40db1fb0841ab1d24c6da52da3a80c93698cbc",
+   "bytes": 13483039
+  }
+ },
+ "built_at": "2026-11-26T18:57:51.217233+00:00"
+}

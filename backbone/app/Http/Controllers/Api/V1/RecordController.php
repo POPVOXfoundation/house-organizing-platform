@@ -3,10 +3,10 @@
 namespace App\Http\Controllers\Api\V1;
 
 use App\Authority\AuthorityResolver;
+use App\Ledger\BranchClock;
 use App\Ledger\Ledger;
 use App\Ledger\LedgerEvent;
 use App\Ledger\Store;
-use Carbon\CarbonImmutable;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
@@ -38,6 +38,7 @@ class RecordController extends Controller
 
         return response()->json(['data' => $this->personRow($p) + [
             'roles' => $this->house('role_terms', $branch)->where('person_id', $id)->orderBy('starts_at')->get(),
+            'current_roles' => BranchClock::current($this->house('role_terms', $branch)->where('person_id', $id), $branch)->get(),
             'committee_seats' => $this->house('committee_seats', $branch)->where('person_id', $id)->whereNull('ended_at')->get(),
         ], 'meta' => ['branch' => $branch]]);
     }
@@ -61,7 +62,7 @@ class RecordController extends Controller
             'jurisdiction' => $this->house('jurisdiction_entries', $branch)->where('committee_id', $id)->whereNull('superseded_at')->orderBy('id')->get(),
             'seats' => $this->house('committee_seats', $branch)->where('committee_id', $id)->whereNull('ended_at')
                 ->orderBy('party')->orderBy('rank')->get(),
-            'leadership' => $this->house('role_terms', $branch)->where('office_id', "committee:{$id}")->whereNull('ends_at')->get(),
+            'leadership' => BranchClock::current($this->house('role_terms', $branch)->where('office_id', "committee:{$id}"), $branch)->get(),
         ], 'meta' => ['branch' => $branch]]);
     }
 
@@ -110,7 +111,7 @@ class RecordController extends Controller
             'convened_at' => $state?->convened_at,
             'rules_adopted_at' => $state?->rules_adopted_at,
             'rules_version' => $state?->rules_version,
-            'speaker' => app(AuthorityResolver::class)->holder('speaker', 'office:speaker', $this->branchNow($branch), $branch),
+            'speaker' => app(AuthorityResolver::class)->holder('speaker', 'office:speaker', BranchClock::now($branch), $branch),
         ], 'meta' => ['branch' => $branch]]);
     }
 
@@ -148,17 +149,6 @@ class RecordController extends Controller
         }
 
         return response()->json(['data' => $rows->values(), 'meta' => ['branch' => $branch]]);
-    }
-
-    /**
-     * The present moment on a branch. A scenario branch runs on a simulated
-     * clock, so its present is its latest event if that is later than now.
-     */
-    protected function branchNow(string $branch): CarbonImmutable
-    {
-        $latest = DB::connection('house')->table('events')->where('branch', $branch)->max('effective_at');
-
-        return $latest ? CarbonImmutable::now('UTC')->max(CarbonImmutable::parse($latest)) : CarbonImmutable::now('UTC');
     }
 
     protected function house(string $table, string $branch)

@@ -16,7 +16,7 @@ class HouseProjector implements Projector
 {
     public const TABLES = [
         'congress_state', 'people', 'offices', 'role_terms', 'delegations', 'committees',
-        'jurisdiction_entries', 'committee_seats', 'bills', 'referrals',
+        'jurisdiction_entries', 'committee_seats', 'bills', 'referrals', 'election_results', 'calendar_events',
     ];
 
     public function supports(Store $store): bool
@@ -99,6 +99,20 @@ class HouseProjector implements Projector
                 'status' => 'introduced', 'basis_event_id' => $event->id,
             ]),
             'referral.made' => $this->referralMade($event, $branch),
+            'election.result_reported' => $this->upsert('election_results', ['branch', 'id'], [
+                'branch' => $branch, 'id' => $event->objectId, 'congress' => $event->congress,
+                'state' => $p['state'], 'district' => $p['district'], 'status' => $p['status'],
+                'winner_person_id' => $p['winner']['person_id'] ?? null, 'winner_name' => $p['winner']['name'] ?? null,
+                'winner_party' => $p['winner']['party'] ?? null, 'winner_kind' => $p['winner']['kind'] ?? null,
+                'incumbent_name' => $p['incumbent'] ?? null, 'incumbent_party' => $p['incumbent_party'] ?? null,
+                'result_text' => $p['result_text'] ?? null, 'candidates' => json_encode($p['candidates'] ?? []),
+                'effective_at' => $this->time($event->effectiveAt), 'basis_event_id' => $event->id,
+            ]),
+            'calendar.event_recorded' => $this->upsert('calendar_events', ['branch', 'id'], [
+                'branch' => $branch, 'id' => $event->objectId, 'title' => $p['title'], 'category' => $p['category'],
+                'starts_on' => $p['starts_on'], 'ends_on' => $p['ends_on'], 'status' => $p['status'] ?? null,
+                'description' => $p['description'] ?? null, 'url' => $p['url'] ?? null, 'basis_event_id' => $event->id,
+            ]),
             default => null,
         };
     }

@@ -5,11 +5,13 @@ namespace App\Ingest;
 use App\Ledger\AuthorityDomain;
 use App\Ledger\EventClass;
 use App\Ledger\EventDraft;
+use App\Ledger\Hasher;
 use App\Ledger\Ledger;
 use App\Ledger\LedgerEvent;
 use App\Ledger\Store;
 use App\Ledger\Visibility;
 use Carbon\CarbonImmutable;
+use Illuminate\Support\Facades\DB;
 
 /**
  * Records what a source reports: for example, the Clerk's record that the
@@ -56,5 +58,33 @@ class Observer
             objectVersion: $objectVersion,
             source: $source + ['retrieved_at' => $source['retrieved_at'] ?? now()->toIso8601String()],
         ), $branch);
+    }
+
+    /**
+     * Record an observation only if it differs from the latest observation
+     * of the same object and action on the branch. Re-running an ingest
+     * therefore appends only what changed at the source.
+     */
+    public function observeIfChanged(
+        string $actionType,
+        string $objectType,
+        string $objectId,
+        array $payload,
+        array $source,
+        CarbonImmutable $effectiveAt,
+        array $observedAct = [],
+        string $branch = Ledger::MAIN,
+        ?int $congress = null,
+        ?int $objectVersion = null,
+    ): ?LedgerEvent {
+        $latest = DB::connection(Store::House->connection())->table('events')
+            ->where('branch', $branch)->where('object_type', $objectType)->where('object_id', $objectId)
+            ->where('action_type', $actionType)->orderByDesc('sequence')->value('payload');
+
+        if ($latest !== null && Hasher::canonical(json_decode($latest, true)) === Hasher::canonical($payload)) {
+            return null;
+        }
+
+        return $this->observe($actionType, $objectType, $objectId, $payload, $source, $effectiveAt, $observedAct, $branch, $congress, $objectVersion);
     }
 }

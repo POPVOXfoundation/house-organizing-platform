@@ -37,6 +37,29 @@ php artisan migrate
 php artisan test
 ```
 
+## Loading the record
+
+The real House record goes on the main line; the simulated 120th Congress goes on a scenario branch.
+
+```bash
+# 1. Download sources into data/sources/raw/ (see data/sources/manifest.json for addresses),
+#    then build the seed files:
+cd data && python3 -I scripts/parse_wiki_results.py sources/raw/wiki-2026-house.json sources/raw/parsed-2026.json
+python3 -I scripts/build_seed.py
+
+# 2. Record the real House record and 2026 results as observations (safe to rerun):
+cd ../backbone && php artisan ingest:house
+
+# 3. Start the simulated scenario, and play Opening Day when the demo needs it:
+php artisan scenario start
+php artisan scenario advance opening-day
+php artisan scenario reset
+```
+
+Sources: the POPVOX members API (CongressLink), the open congress-legislators dataset, GPO's House Manual for the 119th Congress (Rule X), and Wikipedia's compilation of 2026 House results, which cites AP. Members-elect without Bioguide IDs get provisional identifiers (`provisional:<state>-<name>`).
+
+The full test suite includes slow tests that load the real record. For a quick run: `php artisan test --exclude-group=slow`.
+
 ## API
 
 Version 1 is served under `/api/v1`. Its resources are institutional records and acts, not interface views. `GET /api/v1/act-types` lists every act the backbone accepts, with its authority, required signatures and whether it can be delegated.

@@ -1,0 +1,926 @@
+[
+ {
+  "id": "HSAG",
+  "parent_id": null,
+  "name": "Committee on Agriculture",
+  "kind": "standing",
+  "url": "https://agriculture.house.gov/"
+ },
+ {
+  "id": "HSAG15",
+  "parent_id": "HSAG",
+  "name": "Subcommittee on Forestry and Horticulture",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAG22",
+  "parent_id": "HSAG",
+  "name": "Subcommittee on Commodity Markets, Digital Assets, and Rural Development",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAG16",
+  "parent_id": "HSAG",
+  "name": "Subcommittee on General Farm Commodities, Risk Management, and Credit",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAG29",
+  "parent_id": "HSAG",
+  "name": "Subcommittee on Livestock, Dairy, and Poultry",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAG14",
+  "parent_id": "HSAG",
+  "name": "Subcommittee on Conservation, Research, and Biotechnology",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAG03",
+  "parent_id": "HSAG",
+  "name": "Subcommittee on Nutrition and Foreign Agriculture",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAP",
+  "parent_id": null,
+  "name": "Committee on Appropriations",
+  "kind": "standing",
+  "url": "https://appropriations.house.gov/"
+ },
+ {
+  "id": "HSAP01",
+  "parent_id": "HSAP",
+  "name": "Subcommittee on Agriculture, Rural Development, Food and Drug Administration, and Related Agencies",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAP19",
+  "parent_id": "HSAP",
+  "name": "Subcommittee on Commerce, Justice, Science, and Related Agencies",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAP02",
+  "parent_id": "HSAP",
+  "name": "Subcommittee on Defense",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAP10",
+  "parent_id": "HSAP",
+  "name": "Subcommittee on Energy and Water Development and Related Agencies",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAP23",
+  "parent_id": "HSAP",
+  "name": "Subcommittee on Financial Services and General Government",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAP15",
+  "parent_id": "HSAP",
+  "name": "Subcommittee on Homeland Security",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAP06",
+  "parent_id": "HSAP",
+  "name": "Subcommittee on Interior, Environment, and Related Agencies",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAP07",
+  "parent_id": "HSAP",
+  "name": "Subcommittee on Labor, Health and Human Services, Education, and Related Agencies",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAP24",
+  "parent_id": "HSAP",
+  "name": "Subcommittee on Legislative Branch",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAP18",
+  "parent_id": "HSAP",
+  "name": "Subcommittee on Military Construction, Veterans Affairs, and Related Agencies",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAP04",
+  "parent_id": "HSAP",
+  "name": "Subcommittee on National Security, Department of State, and Related Programs",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAP20",
+  "parent_id": "HSAP",
+  "name": "Subcommittee on Transportation, Housing and Urban Development, and Related Agencies",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAS",
+  "parent_id": null,
+  "name": "Committee on Armed Services",
+  "kind": "standing",
+  "url": "https://armedservices.house.gov/"
+ },
+ {
+  "id": "HSAS25",
+  "parent_id": "HSAS",
+  "name": "Subcommittee on Tactical Air and Land Forces",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAS02",
+  "parent_id": "HSAS",
+  "name": "Subcommittee on Military Personnel",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAS03",
+  "parent_id": "HSAS",
+  "name": "Subcommittee on Readiness",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAS28",
+  "parent_id": "HSAS",
+  "name": "Subcommittee on Seapower and Projection Forces",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAS29",
+  "parent_id": "HSAS",
+  "name": "Subcommittee on Strategic Forces",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAS26",
+  "parent_id": "HSAS",
+  "name": "Subcommittee on Intelligence and Special Operations",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSAS35",
+  "parent_id": "HSAS",
+  "name": "Subcommittee on Cyber, Information Technologies, and Innovation",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSBA",
+  "parent_id": null,
+  "name": "Committee on Financial Services",
+  "kind": "standing",
+  "url": "https://financialservices.house.gov/"
+ },
+ {
+  "id": "HSBA16",
+  "parent_id": "HSBA",
+  "name": "Subcommittee on Capital Markets",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSBA04",
+  "parent_id": "HSBA",
+  "name": "Subcommittee on Housing and Insurance",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSBA09",
+  "parent_id": "HSBA",
+  "name": "Subcommittee on Oversight and Investigations",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSBA20",
+  "parent_id": "HSBA",
+  "name": "Subcommittee on Financial Institutions",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSBA21",
+  "parent_id": "HSBA",
+  "name": "Subcommittee on Digital Assets, Financial Technology, and Artificial Intelligence",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSBA10",
+  "parent_id": "HSBA",
+  "name": "Subcommittee on National Security, Illicit Finance, and International Financial Institutions",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSBU",
+  "parent_id": null,
+  "name": "Committee on the Budget",
+  "kind": "standing",
+  "url": "https://budget.house.gov/"
+ },
+ {
+  "id": "HSED",
+  "parent_id": null,
+  "name": "Committee on Education and Workforce",
+  "kind": "standing",
+  "url": "https://edlabor.house.gov/"
+ },
+ {
+  "id": "HSED14",
+  "parent_id": "HSED",
+  "name": "Subcommittee on Early Childhood, Elementary, and Secondary Education",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSED02",
+  "parent_id": "HSED",
+  "name": "Subcommittee on Health, Employment, Labor, and Pensions",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSED13",
+  "parent_id": "HSED",
+  "name": "Subcommittee on Higher Education and Workforce Development",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSED10",
+  "parent_id": "HSED",
+  "name": "Subcommittee on Workforce Protections",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSFA",
+  "parent_id": null,
+  "name": "Committee on Foreign Affairs",
+  "kind": "standing",
+  "url": "https://foreignaffairs.house.gov/"
+ },
+ {
+  "id": "HSFA16",
+  "parent_id": "HSFA",
+  "name": "Subcommittee on Africa",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSFA05",
+  "parent_id": "HSFA",
+  "name": "Subcommittee on East Asia and Pacific",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSFA14",
+  "parent_id": "HSFA",
+  "name": "Subcommittee on Europe",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSFA13",
+  "parent_id": "HSFA",
+  "name": "Subcommittee on Middle East and North Africa",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSFA07",
+  "parent_id": "HSFA",
+  "name": "Subcommittee on Western Hemisphere",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSFA17",
+  "parent_id": "HSFA",
+  "name": "Subcommittee on Oversight and Intelligence",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSFA19",
+  "parent_id": "HSFA",
+  "name": "Subcommittee on South and Central Asia",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSGO",
+  "parent_id": null,
+  "name": "Committee on Oversight and Government Reform",
+  "kind": "standing",
+  "url": "https://oversight.house.gov/"
+ },
+ {
+  "id": "HSGO24",
+  "parent_id": "HSGO",
+  "name": "Subcommittee on Government Operations",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSGO06",
+  "parent_id": "HSGO",
+  "name": "Subcommittee on Military and Foreign Affairs",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSGO27",
+  "parent_id": "HSGO",
+  "name": "Subcommittee on Health Care and Financial Services",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSGO05",
+  "parent_id": "HSGO",
+  "name": "Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSGO12",
+  "parent_id": "HSGO",
+  "name": "Subcommittee on Cybersecurity, Information Technology, and Government Innovation",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSGO16",
+  "parent_id": "HSGO",
+  "name": "Subcommittee on Delivering on Government Efficiency",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSGO33",
+  "parent_id": "HSGO",
+  "name": "Subcommittee on Federal Law Enforcement",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSHA",
+  "parent_id": null,
+  "name": "Committee on House Administration",
+  "kind": "standing",
+  "url": "https://cha.house.gov/"
+ },
+ {
+  "id": "HSHA08",
+  "parent_id": "HSHA",
+  "name": "Subcommittee on Elections",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSHA27",
+  "parent_id": "HSHA",
+  "name": "Subcommittee on Modernization and Innovation",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSHM",
+  "parent_id": null,
+  "name": "Committee on Homeland Security",
+  "kind": "standing",
+  "url": "https://homeland.house.gov/"
+ },
+ {
+  "id": "HSHM11",
+  "parent_id": "HSHM",
+  "name": "Subcommittee on Border Security and Enforcement",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSHM12",
+  "parent_id": "HSHM",
+  "name": "Subcommittee on Emergency Management and Technology",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSHM08",
+  "parent_id": "HSHM",
+  "name": "Subcommittee on Cybersecurity and Infrastructure Protection",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSHM05",
+  "parent_id": "HSHM",
+  "name": "Subcommittee on Counterterrorism and Intelligence",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSHM09",
+  "parent_id": "HSHM",
+  "name": "Subcommittee on Oversight, Investigations, and Accountability",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSHM07",
+  "parent_id": "HSHM",
+  "name": "Subcommittee on Transportation and Maritime Security",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSIF",
+  "parent_id": null,
+  "name": "Committee on Energy and Commerce",
+  "kind": "standing",
+  "url": "https://energycommerce.house.gov/"
+ },
+ {
+  "id": "HSIF17",
+  "parent_id": "HSIF",
+  "name": "Subcommittee on Commerce, Manufacturing, and Trade",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSIF16",
+  "parent_id": "HSIF",
+  "name": "Subcommittee on Communications and Technology",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSIF03",
+  "parent_id": "HSIF",
+  "name": "Subcommittee on Energy",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSIF14",
+  "parent_id": "HSIF",
+  "name": "Subcommittee on Health",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSIF02",
+  "parent_id": "HSIF",
+  "name": "Subcommittee on Oversight and Investigations",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSIF18",
+  "parent_id": "HSIF",
+  "name": "Subcommittee on Environment",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSII",
+  "parent_id": null,
+  "name": "Committee on Natural Resources",
+  "kind": "standing",
+  "url": "https://naturalresources.house.gov/"
+ },
+ {
+  "id": "HSII06",
+  "parent_id": "HSII",
+  "name": "Subcommittee on Energy and Mineral Resources",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSII10",
+  "parent_id": "HSII",
+  "name": "Subcommittee on Federal Lands",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSII13",
+  "parent_id": "HSII",
+  "name": "Subcommittee on Water, Wildlife and Fisheries",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSII24",
+  "parent_id": "HSII",
+  "name": "Subcommittee on Indian and Insular Affairs",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSII15",
+  "parent_id": "HSII",
+  "name": "Subcommittee on Oversight and Investigations",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HLIG",
+  "parent_id": null,
+  "name": "Permanent Select Committee on Intelligence",
+  "kind": "select",
+  "url": "https://intelligence.house.gov/"
+ },
+ {
+  "id": "HLIG09",
+  "parent_id": "HLIG",
+  "name": "Subcommittee on Oversight and Investigations",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HLIG01",
+  "parent_id": "HLIG",
+  "name": "Subcommittee on Central Intelligence Agency",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HLIG02",
+  "parent_id": "HLIG",
+  "name": "Subcommittee on National Security Agency and Cyber",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HLIG04",
+  "parent_id": "HLIG",
+  "name": "Subcommittee on Defense Intelligence and Overhead Architecture",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HLIG06",
+  "parent_id": "HLIG",
+  "name": "Subcommittee on National Intelligence Enterprise",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HLIG11",
+  "parent_id": "HLIG",
+  "name": "Subcommittee on Open Source Intelligence",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSJU",
+  "parent_id": null,
+  "name": "Committee on the Judiciary",
+  "kind": "standing",
+  "url": "https://judiciary.house.gov/"
+ },
+ {
+  "id": "HSJU10",
+  "parent_id": "HSJU",
+  "name": "Subcommittee on The Constitution and Limited Government",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSJU03",
+  "parent_id": "HSJU",
+  "name": "Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSJU08",
+  "parent_id": "HSJU",
+  "name": "Subcommittee on Crime and Federal Government Surveillance",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSJU01",
+  "parent_id": "HSJU",
+  "name": "Subcommittee on Immigration Integrity, Security, and Enforcement",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSJU05",
+  "parent_id": "HSJU",
+  "name": "Subcommittee on The Administrative State, Regulatory Reform, and Antitrust",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSJU13",
+  "parent_id": "HSJU",
+  "name": "Subcommittee on Oversight",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSPW",
+  "parent_id": null,
+  "name": "Committee on Transportation and Infrastructure",
+  "kind": "standing",
+  "url": "https://transportation.house.gov/"
+ },
+ {
+  "id": "HSPW05",
+  "parent_id": "HSPW",
+  "name": "Subcommittee on Aviation",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSPW07",
+  "parent_id": "HSPW",
+  "name": "Subcommittee on Coast Guard and Maritime Transportation",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSPW13",
+  "parent_id": "HSPW",
+  "name": "Subcommittee on Economic Development, Public Buildings, and Emergency Management",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSPW12",
+  "parent_id": "HSPW",
+  "name": "Subcommittee on Highways and Transit",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSPW14",
+  "parent_id": "HSPW",
+  "name": "Subcommittee on Railroads, Pipelines, and Hazardous Materials",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSPW02",
+  "parent_id": "HSPW",
+  "name": "Subcommittee on Water Resources and Environment",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSRU",
+  "parent_id": null,
+  "name": "Committee on Rules",
+  "kind": "standing",
+  "url": "https://rules.house.gov/"
+ },
+ {
+  "id": "HSRU02",
+  "parent_id": "HSRU",
+  "name": "Subcommittee on Legislative and Budget Process",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSRU04",
+  "parent_id": "HSRU",
+  "name": "Subcommittee on Rules and Organization of the House",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSSM",
+  "parent_id": null,
+  "name": "Committee on Small Business",
+  "kind": "standing",
+  "url": "https://smallbusiness.house.gov/"
+ },
+ {
+  "id": "HSSM23",
+  "parent_id": "HSSM",
+  "name": "Subcommittee on Contracting and Infrastructure",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSSM24",
+  "parent_id": "HSSM",
+  "name": "Subcommittee on Oversight, Investigations, and Regulations",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSSM27",
+  "parent_id": "HSSM",
+  "name": "Subcommittee on Economic Growth, Tax, and Capital Access",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSSM21",
+  "parent_id": "HSSM",
+  "name": "Subcommittee on Rural Development, Energy, and Supply Chains",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSSM22",
+  "parent_id": "HSSM",
+  "name": "Subcommittee on Innovation, Entrepreneurship, and Workforce Development",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSSO",
+  "parent_id": null,
+  "name": "Committee on Ethics",
+  "kind": "standing",
+  "url": "https://ethics.house.gov/"
+ },
+ {
+  "id": "HSSY",
+  "parent_id": null,
+  "name": "Committee on Science, Space, and Technology",
+  "kind": "standing",
+  "url": "https://science.house.gov/"
+ },
+ {
+  "id": "HSSY20",
+  "parent_id": "HSSY",
+  "name": "Subcommittee on Energy",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSSY21",
+  "parent_id": "HSSY",
+  "name": "Subcommittee on Investigations and Oversight",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSSY16",
+  "parent_id": "HSSY",
+  "name": "Subcommittee on Space and Aeronautics",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSSY18",
+  "parent_id": "HSSY",
+  "name": "Subcommittee on Environment",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSSY15",
+  "parent_id": "HSSY",
+  "name": "Subcommittee on Research and Technology",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSVR",
+  "parent_id": null,
+  "name": "Committee on Veterans' Affairs",
+  "kind": "standing",
+  "url": "https://veterans.house.gov/"
+ },
+ {
+  "id": "HSVR09",
+  "parent_id": "HSVR",
+  "name": "Subcommittee on Disability Assistance and Memorial Affairs",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSVR10",
+  "parent_id": "HSVR",
+  "name": "Subcommittee on Economic Opportunity",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSVR03",
+  "parent_id": "HSVR",
+  "name": "Subcommittee on Health",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSVR08",
+  "parent_id": "HSVR",
+  "name": "Subcommittee on Oversight and Investigations",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSVR11",
+  "parent_id": "HSVR",
+  "name": "Subcommittee on Technology Modernization",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSWM",
+  "parent_id": null,
+  "name": "Committee on Ways and Means",
+  "kind": "standing",
+  "url": "https://waysandmeans.house.gov/"
+ },
+ {
+  "id": "HSWM02",
+  "parent_id": "HSWM",
+  "name": "Subcommittee on Health",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSWM03",
+  "parent_id": "HSWM",
+  "name": "Subcommittee on Work and Welfare",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSWM06",
+  "parent_id": "HSWM",
+  "name": "Subcommittee on Oversight",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSWM05",
+  "parent_id": "HSWM",
+  "name": "Subcommittee on Tax",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSWM01",
+  "parent_id": "HSWM",
+  "name": "Subcommittee on Social Security",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSWM04",
+  "parent_id": "HSWM",
+  "name": "Subcommittee on Trade",
+  "kind": "subcommittee",
+  "url": null
+ },
+ {
+  "id": "HSZS",
+  "parent_id": null,
+  "name": "Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party",
+  "kind": "select",
+  "url": null
+ },
+ {
+  "id": "HSQJ",
+  "parent_id": null,
+  "name": "Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021",
+  "kind": "select",
+  "url": null
+ }
+]

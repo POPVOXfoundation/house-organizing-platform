@@ -102,3 +102,11 @@ test('a machine inference is recorded as advice and never changes the record', f
 test('an analysis must say whether it came from a model or a computation', function () {
     app(Analyst::class)->record('x', 'bill', World::BILL, 1, [], ['inputs' => [], 'sources' => []], World::january(), World::BRANCH);
 })->throws(InvalidArgumentException::class);
+
+test('payloads with empty objects and nested values verify after storage', function () {
+    app(Observer::class)->observe('person.recorded', 'person', 'bioguide:E000001',
+        ['kind' => 'member', 'name' => 'Empty Social', 'attributes' => ['social' => (object) [], 'terms' => 3, 'share' => 0.5, 'tags' => []]],
+        ['system' => 'test-fixture'], CarbonImmutable::now());
+
+    expect(app(Ledger::class)->verify(Store::House)['ok'])->toBeTrue();
+});

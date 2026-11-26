@@ -25,6 +25,11 @@ final class Hasher
 
     public static function canonical(mixed $value): string
     {
+        // Normalize through JSON first, the way the database will return the
+        // value: objects become arrays, so an empty object and an empty list
+        // hash the same before and after storage.
+        $value = json_decode(json_encode($value, JSON_PRESERVE_ZERO_FRACTION | JSON_THROW_ON_ERROR), true, 512, JSON_THROW_ON_ERROR);
+
         return json_encode(
             self::sortKeys($value),
             JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRESERVE_ZERO_FRACTION | JSON_THROW_ON_ERROR,

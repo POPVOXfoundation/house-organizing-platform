@@ -1,0 +1,1376 @@
+[
+ {
+  "id": "HSAG-1",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(1)",
+  "text": "Adulteration of seeds, insect pests, and protection of birds and animals in forest reserves."
+ },
+ {
+  "id": "HSAG-2",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(2)",
+  "text": "Agriculture generally."
+ },
+ {
+  "id": "HSAG-3",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(3)",
+  "text": "Agricultural and industrial chemistry."
+ },
+ {
+  "id": "HSAG-4",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(4)",
+  "text": "Agricultural colleges and experiment stations."
+ },
+ {
+  "id": "HSAG-5",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(5)",
+  "text": "Agricultural economics and research."
+ },
+ {
+  "id": "HSAG-6",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(6)",
+  "text": "Agricultural education extension services."
+ },
+ {
+  "id": "HSAG-7",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(7)",
+  "text": "Agricultural production and marketing and stabilization of prices of agricultural products, and commodities (not including distribution outside of the United States)."
+ },
+ {
+  "id": "HSAG-8",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(8)",
+  "text": "Animal industry and diseases of animals."
+ },
+ {
+  "id": "HSAG-9",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(9)",
+  "text": "Commodity exchanges."
+ },
+ {
+  "id": "HSAG-10",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(10)",
+  "text": "Crop insurance and soil conservation."
+ },
+ {
+  "id": "HSAG-11",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(11)",
+  "text": "Dairy industry."
+ },
+ {
+  "id": "HSAG-12",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(12)",
+  "text": "Entomology and plant quarantine."
+ },
+ {
+  "id": "HSAG-13",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(13)",
+  "text": "Extension of farm credit and farm security."
+ },
+ {
+  "id": "HSAG-14",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(14)",
+  "text": "Inspection of livestock, poultry, meat products, and seafood and seafood products."
+ },
+ {
+  "id": "HSAG-15",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(15)",
+  "text": "Forestry in general and forest reserves other than those created from the public domain."
+ },
+ {
+  "id": "HSAG-16",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(16)",
+  "text": "Human nutrition and home economics."
+ },
+ {
+  "id": "HSAG-17",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(17)",
+  "text": "Plant industry, soils, and agricultural engineering."
+ },
+ {
+  "id": "HSAG-18",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(18)",
+  "text": "Rural electrification."
+ },
+ {
+  "id": "HSAG-19",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(19)",
+  "text": "Rural development."
+ },
+ {
+  "id": "HSAG-20",
+  "committee_id": "HSAG",
+  "citation": "House Rule X, clause 1(a)(20)",
+  "text": "Water conservation related to activities of the Department of Agriculture."
+ },
+ {
+  "id": "HSAP-1",
+  "committee_id": "HSAP",
+  "citation": "House Rule X, clause 1(b)(1)",
+  "text": "Appropriation of the revenue for the support of the Government."
+ },
+ {
+  "id": "HSAP-2",
+  "committee_id": "HSAP",
+  "citation": "House Rule X, clause 1(b)(2)",
+  "text": "Rescissions of appropriations contained in appropriation Acts."
+ },
+ {
+  "id": "HSAP-3",
+  "committee_id": "HSAP",
+  "citation": "House Rule X, clause 1(b)(3)",
+  "text": "Transfers of unexpended balances."
+ },
+ {
+  "id": "HSAP-4",
+  "committee_id": "HSAP",
+  "citation": "House Rule X, clause 1(b)(4)",
+  "text": "Bills and joint resolutions reported by other committees that provide new entitlement authority as defined in section 3(9) of the Congressional Budget Act of 1974 and referred to the committee under clause 4(a)(2)."
+ },
+ {
+  "id": "HSAP-5",
+  "committee_id": "HSAP",
+  "citation": "House Rule X, clause 1(b)(5)",
+  "text": "Bills and joint resolutions that provide new budget authority, limitation on the use of funds, or other authority relating to new direct loan obligations and new loan guarantee commitments referencing section 504(b) of the Congressional Budget Act of 1974."
+ },
+ {
+  "id": "HSAS-1",
+  "committee_id": "HSAS",
+  "citation": "House Rule X, clause 1(c)(1)",
+  "text": "Ammunition depots; forts; arsenals; and Army, Navy, Marine Corps, Air Force, and Space Force reservations and establishments."
+ },
+ {
+  "id": "HSAS-2",
+  "committee_id": "HSAS",
+  "citation": "House Rule X, clause 1(c)(2)",
+  "text": "Common defense generally."
+ },
+ {
+  "id": "HSAS-3",
+  "committee_id": "HSAS",
+  "citation": "House Rule X, clause 1(c)(3)",
+  "text": "Conservation, development, and use of naval petroleum and oil shale reserves."
+ },
+ {
+  "id": "HSAS-4",
+  "committee_id": "HSAS",
+  "citation": "House Rule X, clause 1(c)(4)",
+  "text": "The Department of Defense generally, including the Departments of the Army, Navy, and Air Force, generally."
+ },
+ {
+  "id": "HSAS-5",
+  "committee_id": "HSAS",
+  "citation": "House Rule X, clause 1(c)(5)",
+  "text": "Interoceanic canals generally, including measures relating to the maintenance, oper ation, and administration of interoceanic canals."
+ },
+ {
+  "id": "HSAS-6",
+  "committee_id": "HSAS",
+  "citation": "House Rule X, clause 1(c)(6)",
+  "text": "Merchant Marine Academy and State Maritime Academies."
+ },
+ {
+  "id": "HSAS-7",
+  "committee_id": "HSAS",
+  "citation": "House Rule X, clause 1(c)(7)",
+  "text": "Military applications of nuclear energy."
+ },
+ {
+  "id": "HSAS-8",
+  "committee_id": "HSAS",
+  "citation": "House Rule X, clause 1(c)(8)",
+  "text": "Tactical intelligence and intelligence-related activities of the Department of Defense."
+ },
+ {
+  "id": "HSAS-9",
+  "committee_id": "HSAS",
+  "citation": "House Rule X, clause 1(c)(9)",
+  "text": "National security aspects of merchant marine, including financial assistance for the construction and operation of vessels, maintenance of the U.S. shipbuilding and ship repair industrial base, cabotage, cargo preference, and merchant marine officers and seafarers as these matters relate to the national security."
+ },
+ {
+  "id": "HSAS-10",
+  "committee_id": "HSAS",
+  "citation": "House Rule X, clause 1(c)(10)",
+  "text": "Pay, promotion, retirement, and other benefits and privileges of members of the armed forces."
+ },
+ {
+  "id": "HSAS-11",
+  "committee_id": "HSAS",
+  "citation": "House Rule X, clause 1(c)(11)",
+  "text": "Scientific research and development in support of the armed services."
+ },
+ {
+  "id": "HSAS-12",
+  "committee_id": "HSAS",
+  "citation": "House Rule X, clause 1(c)(12)",
+  "text": "Selective service."
+ },
+ {
+  "id": "HSAS-13",
+  "committee_id": "HSAS",
+  "citation": "House Rule X, clause 1(c)(13)",
+  "text": "Size and composition of the Army, Navy, Marine Corps, Air Force, and Space Force."
+ },
+ {
+  "id": "HSAS-14",
+  "committee_id": "HSAS",
+  "citation": "House Rule X, clause 1(c)(14)",
+  "text": "Soldiers' and sailors' homes."
+ },
+ {
+  "id": "HSAS-15",
+  "committee_id": "HSAS",
+  "citation": "House Rule X, clause 1(c)(15)",
+  "text": "Strategic and critical materials necessary for the common defense."
+ },
+ {
+  "id": "HSAS-16",
+  "committee_id": "HSAS",
+  "citation": "House Rule X, clause 1(c)(16)",
+  "text": "Cemeteries administered by the Department of Defense."
+ },
+ {
+  "id": "HSBU-1",
+  "committee_id": "HSBU",
+  "citation": "House Rule X, clause 1(d)(1)",
+  "text": "Concurrent resolutions on the budget (as defined in section 3(4) of the Congressional Budget Act of 1974),"
+ },
+ {
+  "id": "HSBU-2",
+  "committee_id": "HSBU",
+  "citation": "House Rule X, clause 1(d)(2)",
+  "text": "Budget process generally."
+ },
+ {
+  "id": "HSBU-3",
+  "committee_id": "HSBU",
+  "citation": "House Rule X, clause 1(d)(3)",
+  "text": "Establishment, extension, and enforcement of special controls over the Federal budget, including the budgetary treatment of off-budget Federal agencies and measures providing exemption from reduction under any order issued under part C of the Balanced Budget and Emergency Deficit Control Act of 1985."
+ },
+ {
+  "id": "HSED-1",
+  "committee_id": "HSED",
+  "citation": "House Rule X, clause 1(e)(1)",
+  "text": "Child labor."
+ },
+ {
+  "id": "HSED-2",
+  "committee_id": "HSED",
+  "citation": "House Rule X, clause 1(e)(2)",
+  "text": "Gallaudet University and Howard University and Hospital."
+ },
+ {
+  "id": "HSED-3",
+  "committee_id": "HSED",
+  "citation": "House Rule X, clause 1(e)(3)",
+  "text": "Convict labor and the entry of goods made by convicts into interstate commerce."
+ },
+ {
+  "id": "HSED-4",
+  "committee_id": "HSED",
+  "citation": "House Rule X, clause 1(e)(4)",
+  "text": "Food programs for children in schools."
+ },
+ {
+  "id": "HSED-5",
+  "committee_id": "HSED",
+  "citation": "House Rule X, clause 1(e)(5)",
+  "text": "Labor standards and statistics."
+ },
+ {
+  "id": "HSED-6",
+  "committee_id": "HSED",
+  "citation": "House Rule X, clause 1(e)(6)",
+  "text": "Education or labor generally."
+ },
+ {
+  "id": "HSED-7",
+  "committee_id": "HSED",
+  "citation": "House Rule X, clause 1(e)(7)",
+  "text": "Mediation and arbitration of labor disputes."
+ },
+ {
+  "id": "HSED-8",
+  "committee_id": "HSED",
+  "citation": "House Rule X, clause 1(e)(8)",
+  "text": "Regulation or prevention of importation of foreign laborers under contract."
+ },
+ {
+  "id": "HSED-9",
+  "committee_id": "HSED",
+  "citation": "House Rule X, clause 1(e)(9)",
+  "text": "Workers' compensation."
+ },
+ {
+  "id": "HSED-10",
+  "committee_id": "HSED",
+  "citation": "House Rule X, clause 1(e)(10)",
+  "text": "Vocational rehabilitation."
+ },
+ {
+  "id": "HSED-11",
+  "committee_id": "HSED",
+  "citation": "House Rule X, clause 1(e)(11)",
+  "text": "Wages and hours of labor."
+ },
+ {
+  "id": "HSED-12",
+  "committee_id": "HSED",
+  "citation": "House Rule X, clause 1(e)(12)",
+  "text": "Welfare of miners."
+ },
+ {
+  "id": "HSED-13",
+  "committee_id": "HSED",
+  "citation": "House Rule X, clause 1(e)(13)",
+  "text": "Work incentive programs."
+ },
+ {
+  "id": "HSED-14",
+  "committee_id": "HSED",
+  "citation": "House Rule X, clause 1(e)(14)",
+  "text": "Organization, administration, and general management of the Department of Education."
+ },
+ {
+  "id": "HSED-15",
+  "committee_id": "HSED",
+  "citation": "House Rule X, clause 1(e)(15)",
+  "text": "Organization, administration, and general management of the Department of Labor."
+ },
+ {
+  "id": "HSIF-1",
+  "committee_id": "HSIF",
+  "citation": "House Rule X, clause 1(f)(1)",
+  "text": "Biomedical research and development."
+ },
+ {
+  "id": "HSIF-2",
+  "committee_id": "HSIF",
+  "citation": "House Rule X, clause 1(f)(2)",
+  "text": "Consumer affairs and consumer protection."
+ },
+ {
+  "id": "HSIF-3",
+  "committee_id": "HSIF",
+  "citation": "House Rule X, clause 1(f)(3)",
+  "text": "Health and health facilities (except health care supported by payroll deductions)."
+ },
+ {
+  "id": "HSIF-4",
+  "committee_id": "HSIF",
+  "citation": "House Rule X, clause 1(f)(4)",
+  "text": "Interstate energy compacts."
+ },
+ {
+  "id": "HSIF-5",
+  "committee_id": "HSIF",
+  "citation": "House Rule X, clause 1(f)(5)",
+  "text": "Interstate and foreign commerce generally."
+ },
+ {
+  "id": "HSIF-6",
+  "committee_id": "HSIF",
+  "citation": "House Rule X, clause 1(f)(6)",
+  "text": "Exploration, production, storage, supply, marketing, pricing, and regulation of energy resources, including all fossil fuels, solar energy, and other unconventional or renewable energy resources."
+ },
+ {
+  "id": "HSIF-7",
+  "committee_id": "HSIF",
+  "citation": "House Rule X, clause 1(f)(7)",
+  "text": "Conservation of energy resources."
+ },
+ {
+  "id": "HSIF-8",
+  "committee_id": "HSIF",
+  "citation": "House Rule X, clause 1(f)(8)",
+  "text": "Energy information generally."
+ },
+ {
+  "id": "HSIF-9",
+  "committee_id": "HSIF",
+  "citation": "House Rule X, clause 1(f)(9)",
+  "text": "The generation and marketing of power (except by federally chartered or Federal regional power marketing authorities); reliability and interstate transmission of, and ratemaking for, all power; and siting of generation facilities (except the installation of interconnections between Government waterpower projects)."
+ },
+ {
+  "id": "HSIF-10",
+  "committee_id": "HSIF",
+  "citation": "House Rule X, clause 1(f)(10)",
+  "text": "General management of the Department of Energy and management and all functions of the Federal Energy Regulatory Commission."
+ },
+ {
+  "id": "HSIF-11",
+  "committee_id": "HSIF",
+  "citation": "House Rule X, clause 1(f)(11)",
+  "text": "National energy policy generally."
+ },
+ {
+  "id": "HSIF-12",
+  "committee_id": "HSIF",
+  "citation": "House Rule X, clause 1(f)(12)",
+  "text": "Public health and quarantine."
+ },
+ {
+  "id": "HSIF-13",
+  "committee_id": "HSIF",
+  "citation": "House Rule X, clause 1(f)(13)",
+  "text": "Regulation of the domestic nuclear energy industry, including regulation of research and development reactors and nuclear regulatory research."
+ },
+ {
+  "id": "HSIF-14",
+  "committee_id": "HSIF",
+  "citation": "House Rule X, clause 1(f)(14)",
+  "text": "Regulation of interstate and foreign communications."
+ },
+ {
+  "id": "HSIF-note",
+  "committee_id": "HSIF",
+  "citation": "House Rule X, clause 1(f)",
+  "text": "The committee shall have the same jurisdiction with respect to regulation of nuclear facilities and of use of nuclear energy as it has with respect to regulation of nonnuclear facilities and of use of nonnuclear energy."
+ },
+ {
+  "id": "HSIF-15",
+  "committee_id": "HSIF",
+  "citation": "House Rule X, clause 1(f)(15)",
+  "text": "Travel and tourism."
+ },
+ {
+  "id": "HSBA-1",
+  "committee_id": "HSBA",
+  "citation": "House Rule X, clause 1(h)(1)",
+  "text": "Banks and banking, including deposit insurance and Federal monetary policy."
+ },
+ {
+  "id": "HSBA-2",
+  "committee_id": "HSBA",
+  "citation": "House Rule X, clause 1(h)(2)",
+  "text": "Economic stabilization, defense production, renegotiation, and control of the price of commodities, rents, and services."
+ },
+ {
+  "id": "HSBA-3",
+  "committee_id": "HSBA",
+  "citation": "House Rule X, clause 1(h)(3)",
+  "text": "Financial aid to commerce and industry (other than transportation)."
+ },
+ {
+  "id": "HSBA-4",
+  "committee_id": "HSBA",
+  "citation": "House Rule X, clause 1(h)(4)",
+  "text": "Insurance generally."
+ },
+ {
+  "id": "HSBA-5",
+  "committee_id": "HSBA",
+  "citation": "House Rule X, clause 1(h)(5)",
+  "text": "International finance."
+ },
+ {
+  "id": "HSBA-6",
+  "committee_id": "HSBA",
+  "citation": "House Rule X, clause 1(h)(6)",
+  "text": "International financial and monetary organizations."
+ },
+ {
+  "id": "HSBA-7",
+  "committee_id": "HSBA",
+  "citation": "House Rule X, clause 1(h)(7)",
+  "text": "Money and credit, including currency and the issuance of notes and redemption thereof; gold and silver, including the coinage thereof; valuation and revaluation of the dollar."
+ },
+ {
+  "id": "HSBA-8",
+  "committee_id": "HSBA",
+  "citation": "House Rule X, clause 1(h)(8)",
+  "text": "Public and private housing."
+ },
+ {
+  "id": "HSBA-9",
+  "committee_id": "HSBA",
+  "citation": "House Rule X, clause 1(h)(9)",
+  "text": "Securities and exchanges."
+ },
+ {
+  "id": "HSBA-10",
+  "committee_id": "HSBA",
+  "citation": "House Rule X, clause 1(h)(10)",
+  "text": "Urban development."
+ },
+ {
+  "id": "HSFA-1",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(1)",
+  "text": "Relations of the United States with foreign nations generally."
+ },
+ {
+  "id": "HSFA-2",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(2)",
+  "text": "Acquisition of land and buildings for embassies and legations in foreign countries."
+ },
+ {
+  "id": "HSFA-3",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(3)",
+  "text": "Establishment of boundary lines between the United States and foreign nations."
+ },
+ {
+  "id": "HSFA-4",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(4)",
+  "text": "Export controls, including nonproliferation of nuclear technology and nuclear hardware."
+ },
+ {
+  "id": "HSFA-5",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(5)",
+  "text": "Foreign loans."
+ },
+ {
+  "id": "HSFA-6",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(6)",
+  "text": "International commodity agreements (other than those involving sugar), including all agreements for cooperation in the export of nuclear technology and nuclear hardware."
+ },
+ {
+  "id": "HSFA-7",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(7)",
+  "text": "International conferences and congresses."
+ },
+ {
+  "id": "HSFA-8",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(8)",
+  "text": "International education."
+ },
+ {
+  "id": "HSFA-9",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(9)",
+  "text": "Intervention abroad and declarations of war."
+ },
+ {
+  "id": "HSFA-10",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(10)",
+  "text": "Diplomatic service."
+ },
+ {
+  "id": "HSFA-11",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(11)",
+  "text": "Measures to foster commercial intercourse with foreign nations and to safeguard American business interests abroad."
+ },
+ {
+  "id": "HSFA-12",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(12)",
+  "text": "International economic policy."
+ },
+ {
+  "id": "HSFA-13",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(13)",
+  "text": "Neutrality."
+ },
+ {
+  "id": "HSFA-14",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(14)",
+  "text": "Protection of American citizens abroad and expatriation."
+ },
+ {
+  "id": "HSFA-15",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(15)",
+  "text": "The American National Red Cross."
+ },
+ {
+  "id": "HSFA-16",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(16)",
+  "text": "Trading with the enemy."
+ },
+ {
+  "id": "HSFA-17",
+  "committee_id": "HSFA",
+  "citation": "House Rule X, clause 1(i)(17)",
+  "text": "United Nations organizations."
+ },
+ {
+  "id": "HSHM-1",
+  "committee_id": "HSHM",
+  "citation": "House Rule X, clause 1(j)(1)",
+  "text": "Overall homeland security policy."
+ },
+ {
+  "id": "HSHM-2",
+  "committee_id": "HSHM",
+  "citation": "House Rule X, clause 1(j)(2)",
+  "text": "Organization, administration, and general management of the Department of Homeland Security."
+ },
+ {
+  "id": "HSHM-3",
+  "committee_id": "HSHM",
+  "citation": "House Rule X, clause 1(j)(3)",
+  "text": "Functions of the Department of Homeland Security relating to the following: (A) Border and port security (except immigration policy and non-border enforcement). (B) Customs (except customs revenue). (C) Integration, analysis, and dissemination of homeland security information. (D) Domestic preparedness for and collective response to terrorism. (E) Research and development. (F) Transportation security. (G) Cybersecurity."
+ },
+ {
+  "id": "HSHA-1",
+  "committee_id": "HSHA",
+  "citation": "House Rule X, clause 1(k)(1)",
+  "text": "Appropriations from accounts for committee salaries and expenses (except for the Committee on Appropriations); House Information Resources; and allowance and expenses of Members, Delegates, the Resident Commissioner, officers, and administrative offices of the House."
+ },
+ {
+  "id": "HSHA-2",
+  "committee_id": "HSHA",
+  "citation": "House Rule X, clause 1(k)(2)",
+  "text": "Auditing and settling of all accounts described in subparagraph (1)."
+ },
+ {
+  "id": "HSHA-3",
+  "committee_id": "HSHA",
+  "citation": "House Rule X, clause 1(k)(3)",
+  "text": "Employment of persons by the House, including staff for Members, Delegates, the Resident Commissioner, and committees; and reporters of debates, subject to rule VI."
+ },
+ {
+  "id": "HSHA-4",
+  "committee_id": "HSHA",
+  "citation": "House Rule X, clause 1(k)(4)",
+  "text": "Except as provided in paragraph (r)(11), the Library of Congress, including management thereof; the House Library; statuary and pictures; acceptance or purchase of works of art for the Capitol; the Botanic Garden; and purchase of books and manuscripts."
+ },
+ {
+  "id": "HSHA-5",
+  "committee_id": "HSHA",
+  "citation": "House Rule X, clause 1(k)(5)",
+  "text": "The Smithsonian Institution and the incorporation of similar institutions (except as provided in paragraph (r)(11))."
+ },
+ {
+  "id": "HSHA-6",
+  "committee_id": "HSHA",
+  "citation": "House Rule X, clause 1(k)(6)",
+  "text": "Expenditure of accounts described in subparagraph (1)."
+ },
+ {
+  "id": "HSHA-7",
+  "committee_id": "HSHA",
+  "citation": "House Rule X, clause 1(k)(7)",
+  "text": "House Communications Standards Commission."
+ },
+ {
+  "id": "HSHA-8",
+  "committee_id": "HSHA",
+  "citation": "House Rule X, clause 1(k)(8)",
+  "text": "Printing and correction of the Congressional Record."
+ },
+ {
+  "id": "HSHA-9",
+  "committee_id": "HSHA",
+  "citation": "House Rule X, clause 1(k)(9)",
+  "text": "Accounts of the House generally."
+ },
+ {
+  "id": "HSHA-10",
+  "committee_id": "HSHA",
+  "citation": "House Rule X, clause 1(k)(10)",
+  "text": "Assignment of office space for Members, Delegates, the Resident Commissioner, and committees."
+ },
+ {
+  "id": "HSHA-11",
+  "committee_id": "HSHA",
+  "citation": "House Rule X, clause 1(k)(11)",
+  "text": "Disposition of useless executive papers."
+ },
+ {
+  "id": "HSHA-12",
+  "committee_id": "HSHA",
+  "citation": "House Rule X, clause 1(k)(12)",
+  "text": "Election of the President, Vice President, Members, Senators, Delegates, or the Resident Commissioner; corrupt practices; contested elections; credentials and qualifications; and Federal elections generally."
+ },
+ {
+  "id": "HSHA-13",
+  "committee_id": "HSHA",
+  "citation": "House Rule X, clause 1(k)(13)",
+  "text": "Services to the House, including the House Restaurant, parking facilities, and ad ministration of the House Office Buildings and of the House wing of the Capitol."
+ },
+ {
+  "id": "HSHA-14",
+  "committee_id": "HSHA",
+  "citation": "House Rule X, clause 1(k)(14)",
+  "text": "Travel of Members, Delegates, and the Resident Commissioner."
+ },
+ {
+  "id": "HSHA-15",
+  "committee_id": "HSHA",
+  "citation": "House Rule X, clause 1(k)(15)",
+  "text": "Raising, reporting, and use of campaign contributions for candidates for office of Representative, of Delegate, and of Resident Commissioner."
+ },
+ {
+  "id": "HSHA-16",
+  "committee_id": "HSHA",
+  "citation": "House Rule X, clause 1(k)(16)",
+  "text": "Compensation, retirement, and other benefits of the Members, Delegates, the Resident Commissioner, officers, and employees of Congress."
+ },
+ {
+  "id": "HSJU-1",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(1)",
+  "text": "The judiciary and judicial proceedings, civil and criminal."
+ },
+ {
+  "id": "HSJU-2",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(2)",
+  "text": "Administrative practice and procedure."
+ },
+ {
+  "id": "HSJU-3",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(3)",
+  "text": "Apportionment of Representatives."
+ },
+ {
+  "id": "HSJU-4",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(4)",
+  "text": "Bankruptcy, mutiny, espionage, and counterfeiting."
+ },
+ {
+  "id": "HSJU-5",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(5)",
+  "text": "Civil liberties."
+ },
+ {
+  "id": "HSJU-6",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(6)",
+  "text": "Constitutional amendments."
+ },
+ {
+  "id": "HSJU-7",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(7)",
+  "text": "Criminal law enforcement and criminalization."
+ },
+ {
+  "id": "HSJU-8",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(8)",
+  "text": "Federal courts and judges, and local courts in the Territories and possessions."
+ },
+ {
+  "id": "HSJU-9",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(9)",
+  "text": "Immigration policy and non-border enforcement."
+ },
+ {
+  "id": "HSJU-10",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(10)",
+  "text": "Interstate compacts generally."
+ },
+ {
+  "id": "HSJU-11",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(11)",
+  "text": "Claims against the United States."
+ },
+ {
+  "id": "HSJU-12",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(12)",
+  "text": "Meetings of Congress; attendance of Members, Delegates, and the Resident Commissioner; and their acceptance of incompatible offices."
+ },
+ {
+  "id": "HSJU-13",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(13)",
+  "text": "National penitentiaries."
+ },
+ {
+  "id": "HSJU-14",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(14)",
+  "text": "Patents, the Patent and Trademark Office, copyrights, and trademarks."
+ },
+ {
+  "id": "HSJU-15",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(15)",
+  "text": "Presidential succession."
+ },
+ {
+  "id": "HSJU-16",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(16)",
+  "text": "Protection of trade and commerce against unlawful restraints and monopolies."
+ },
+ {
+  "id": "HSJU-17",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(17)",
+  "text": "Revision and codification of the Statutes of the United States."
+ },
+ {
+  "id": "HSJU-18",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(18)",
+  "text": "State and territorial boundary lines."
+ },
+ {
+  "id": "HSJU-19",
+  "committee_id": "HSJU",
+  "citation": "House Rule X, clause 1(l)(19)",
+  "text": "Subversive activities affecting the in- ternal security of the United States."
+ },
+ {
+  "id": "HSII-1",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(1)",
+  "text": "Fisheries and wildlife, including research, restoration, refuges, and conservation."
+ },
+ {
+  "id": "HSII-2",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(2)",
+  "text": "Forest reserves and national parks created from the public domain."
+ },
+ {
+  "id": "HSII-3",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(3)",
+  "text": "Forfeiture of land grants and alien ownership, including alien ownership of mineral lands."
+ },
+ {
+  "id": "HSII-4",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(4)",
+  "text": "Geological Survey."
+ },
+ {
+  "id": "HSII-5",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(5)",
+  "text": "International fishing agreements."
+ },
+ {
+  "id": "HSII-6",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(6)",
+  "text": "Interstate compacts relating to apportionment of waters for irrigation purposes."
+ },
+ {
+  "id": "HSII-7",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(7)",
+  "text": "Irrigation and reclamation, including water supply for reclamation projects and easements of public lands for irrigation projects; and acquisition of private lands when necessary to complete irrigation projects."
+ },
+ {
+  "id": "HSII-8",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(8)",
+  "text": "Native Americans generally, including the care and allotment of Native American lands and general and special measures relating to claims that are paid out of Native American funds."
+ },
+ {
+  "id": "HSII-9",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(9)",
+  "text": "Insular areas of the United States generally (except those affecting the revenue and appropriations)."
+ },
+ {
+  "id": "HSII-10",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(10)",
+  "text": "Military parks and battlefields, national cemeteries administered by the Secretary of the Interior, parks within the District of Columbia, and the erection of monuments to the memory of individuals."
+ },
+ {
+  "id": "HSII-11",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(11)",
+  "text": "Mineral land laws and claims and entries thereunder."
+ },
+ {
+  "id": "HSII-12",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(12)",
+  "text": "Mineral resources of public lands."
+ },
+ {
+  "id": "HSII-13",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(13)",
+  "text": "Mining interests generally."
+ },
+ {
+  "id": "HSII-14",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(14)",
+  "text": "Mining schools and experimental stations."
+ },
+ {
+  "id": "HSII-15",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(15)",
+  "text": "Marine affairs, including coastal zone management (except for measures relating to oil and other pollution of navigable waters)."
+ },
+ {
+  "id": "HSII-16",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(16)",
+  "text": "Oceanography."
+ },
+ {
+  "id": "HSII-17",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(17)",
+  "text": "Petroleum conservation on public lands and conservation of the radium supply in the United States."
+ },
+ {
+  "id": "HSII-18",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(18)",
+  "text": "Preservation of prehistoric ruins and objects of interest on the public domain."
+ },
+ {
+  "id": "HSII-19",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(19)",
+  "text": "Public lands generally, including entry, easements, and grazing thereon."
+ },
+ {
+  "id": "HSII-20",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(20)",
+  "text": "Relations of the United States with Native Americans and Native American tribes."
+ },
+ {
+  "id": "HSII-21",
+  "committee_id": "HSII",
+  "citation": "House Rule X, clause 1(m)(21)",
+  "text": "Trans-Alaska Oil Pipeline (except ratemaking)."
+ },
+ {
+  "id": "HSGO-1",
+  "committee_id": "HSGO",
+  "citation": "House Rule X, clause 1(n)(1)",
+  "text": "Federal civil service, including intergovernmental personnel; and the status of officers and employees of the United States, including their compensation, classification, and retirement."
+ },
+ {
+  "id": "HSGO-2",
+  "committee_id": "HSGO",
+  "citation": "House Rule X, clause 1(n)(2)",
+  "text": "Municipal affairs of the District of Columbia in general (other than appropriations)."
+ },
+ {
+  "id": "HSGO-3",
+  "committee_id": "HSGO",
+  "citation": "House Rule X, clause 1(n)(3)",
+  "text": "Federal paperwork reduction."
+ },
+ {
+  "id": "HSGO-4",
+  "committee_id": "HSGO",
+  "citation": "House Rule X, clause 1(n)(4)",
+  "text": "Government management and accounting measures generally."
+ },
+ {
+  "id": "HSGO-5",
+  "committee_id": "HSGO",
+  "citation": "House Rule X, clause 1(n)(5)",
+  "text": "Holidays and celebrations."
+ },
+ {
+  "id": "HSGO-6",
+  "committee_id": "HSGO",
+  "citation": "House Rule X, clause 1(n)(6)",
+  "text": "Overall economy, efficiency, and management of government operations and activities, including Federal procurement."
+ },
+ {
+  "id": "HSGO-7",
+  "committee_id": "HSGO",
+  "citation": "House Rule X, clause 1(n)(7)",
+  "text": "National archives."
+ },
+ {
+  "id": "HSGO-8",
+  "committee_id": "HSGO",
+  "citation": "House Rule X, clause 1(n)(8)",
+  "text": "Population and demography generally, including the Census."
+ },
+ {
+  "id": "HSGO-9",
+  "committee_id": "HSGO",
+  "citation": "House Rule X, clause 1(n)(9)",
+  "text": "Postal service generally, including transportation of the mails."
+ },
+ {
+  "id": "HSGO-10",
+  "committee_id": "HSGO",
+  "citation": "House Rule X, clause 1(n)(10)",
+  "text": "Public information and records."
+ },
+ {
+  "id": "HSGO-11",
+  "committee_id": "HSGO",
+  "citation": "House Rule X, clause 1(n)(11)",
+  "text": "Relationship of the Federal Government to the States and municipalities generally."
+ },
+ {
+  "id": "HSGO-12",
+  "committee_id": "HSGO",
+  "citation": "House Rule X, clause 1(n)(12)",
+  "text": "Reorganizations in the executive branch of the Government."
+ },
+ {
+  "id": "HSRU-1",
+  "committee_id": "HSRU",
+  "citation": "House Rule X, clause 1(o)(1)",
+  "text": "Rules and joint rules (other than those relating to the Code of Official Conduct) and the order of business of the House."
+ },
+ {
+  "id": "HSRU-2",
+  "committee_id": "HSRU",
+  "citation": "House Rule X, clause 1(o)(2)",
+  "text": "Recesses and final adjournments of Congress."
+ },
+ {
+  "id": "HSSY-1",
+  "committee_id": "HSSY",
+  "citation": "House Rule X, clause 1(p)(1)",
+  "text": "All energy research, development, and demonstration, and projects therefor, and all federally owned or operated nonmilitary energy laboratories."
+ },
+ {
+  "id": "HSSY-2",
+  "committee_id": "HSSY",
+  "citation": "House Rule X, clause 1(p)(2)",
+  "text": "Astronautical research and development, including resources, personnel, equipment, and facilities."
+ },
+ {
+  "id": "HSSY-3",
+  "committee_id": "HSSY",
+  "citation": "House Rule X, clause 1(p)(3)",
+  "text": "Civil aviation research and development."
+ },
+ {
+  "id": "HSSY-4",
+  "committee_id": "HSSY",
+  "citation": "House Rule X, clause 1(p)(4)",
+  "text": "Environmental research and development."
+ },
+ {
+  "id": "HSSY-5",
+  "committee_id": "HSSY",
+  "citation": "House Rule X, clause 1(p)(5)",
+  "text": "Marine research."
+ },
+ {
+  "id": "HSSY-6",
+  "committee_id": "HSSY",
+  "citation": "House Rule X, clause 1(p)(6)",
+  "text": "Commercial application of energy technology."
+ },
+ {
+  "id": "HSSY-7",
+  "committee_id": "HSSY",
+  "citation": "House Rule X, clause 1(p)(7)",
+  "text": "National Institute of Standards and Technology, standardization of weights and measures, and the metric system."
+ },
+ {
+  "id": "HSSY-8",
+  "committee_id": "HSSY",
+  "citation": "House Rule X, clause 1(p)(8)",
+  "text": "National Aeronautics and Space Administration."
+ },
+ {
+  "id": "HSSY-9",
+  "committee_id": "HSSY",
+  "citation": "House Rule X, clause 1(p)(9)",
+  "text": "National Space Council."
+ },
+ {
+  "id": "HSSY-10",
+  "committee_id": "HSSY",
+  "citation": "House Rule X, clause 1(p)(10)",
+  "text": "National Science Foundation."
+ },
+ {
+  "id": "HSSY-11",
+  "committee_id": "HSSY",
+  "citation": "House Rule X, clause 1(p)(11)",
+  "text": "National Weather Service."
+ },
+ {
+  "id": "HSSY-12",
+  "committee_id": "HSSY",
+  "citation": "House Rule X, clause 1(p)(12)",
+  "text": "Outer space, including exploration and control thereof."
+ },
+ {
+  "id": "HSSY-13",
+  "committee_id": "HSSY",
+  "citation": "House Rule X, clause 1(p)(13)",
+  "text": "Science scholarships."
+ },
+ {
+  "id": "HSSY-14",
+  "committee_id": "HSSY",
+  "citation": "House Rule X, clause 1(p)(14)",
+  "text": "Scientific research, development, and demonstration, and projects therefor."
+ },
+ {
+  "id": "HSSM-1",
+  "committee_id": "HSSM",
+  "citation": "House Rule X, clause 1(q)(1)",
+  "text": "Assistance to and protection of small business, including financial aid, regulatory flexibility, and paperwork reduction."
+ },
+ {
+  "id": "HSSM-2",
+  "committee_id": "HSSM",
+  "citation": "House Rule X, clause 1(q)(2)",
+  "text": "Participation of small-business enterprises in Federal procurement and Government contracts."
+ },
+ {
+  "id": "HSPW-1",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(1)",
+  "text": "Coast Guard, including lifesaving service, lighthouses, lightships, ocean derelicts, and the Coast Guard Academy."
+ },
+ {
+  "id": "HSPW-2",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(2)",
+  "text": "Federal management of emergencies and natural disasters."
+ },
+ {
+  "id": "HSPW-3",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(3)",
+  "text": "Flood control and improvement of rivers and harbors."
+ },
+ {
+  "id": "HSPW-4",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(4)",
+  "text": "Inland waterways."
+ },
+ {
+  "id": "HSPW-5",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(5)",
+  "text": "Inspection of merchant marine vessels, lights and signals, lifesaving equipment, and fire protection on such vessels."
+ },
+ {
+  "id": "HSPW-6",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(6)",
+  "text": "Navigation and laws relating thereto, including pilotage."
+ },
+ {
+  "id": "HSPW-7",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(7)",
+  "text": "Registering and licensing of vessels and small boats."
+ },
+ {
+  "id": "HSPW-8",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(8)",
+  "text": "Rules and international arrangements to prevent collisions at sea."
+ },
+ {
+  "id": "HSPW-9",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(9)",
+  "text": "The Capitol Building and the Senate and House Office Buildings."
+ },
+ {
+  "id": "HSPW-10",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(10)",
+  "text": "Construction or maintenance of roads and post roads (other than appropriations therefor)."
+ },
+ {
+  "id": "HSPW-11",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(11)",
+  "text": "Construction or reconstruction, maintenance, and care of buildings and grounds of the Botanic Garden, the Library of Congress, and the Smithsonian Institution."
+ },
+ {
+  "id": "HSPW-12",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(12)",
+  "text": "Merchant marine (except for national security aspects thereof)."
+ },
+ {
+  "id": "HSPW-13",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(13)",
+  "text": "Purchase of sites and construction of post offices, customhouses, Federal courthouses, and Government buildings within the District of Columbia."
+ },
+ {
+  "id": "HSPW-14",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(14)",
+  "text": "Oil and other pollution of navigable waters, including inland, coastal, and ocean waters."
+ },
+ {
+  "id": "HSPW-15",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(15)",
+  "text": "Marine affairs, including coastal zone management, as they relate to oil and other pollution of navigable waters."
+ },
+ {
+  "id": "HSPW-16",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(16)",
+  "text": "Public buildings and occupied or improved grounds of the United States generally."
+ },
+ {
+  "id": "HSPW-17",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(17)",
+  "text": "Public works for the benefit of navigation, including bridges and dams (other than international bridges and dams)."
+ },
+ {
+  "id": "HSPW-18",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(18)",
+  "text": "Related transportation regulatory agencies (except the Transportation Security Administration)."
+ },
+ {
+  "id": "HSPW-19",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(19)",
+  "text": "Roads and the safety thereof."
+ },
+ {
+  "id": "HSPW-20",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(20)",
+  "text": "Transportation, including civil aviation, railroads, water transportation, transportation safety (except automobile safety and transportation security functions of the Department of Homeland Security), transportation infrastructure, transportation labor, and railroad retirement and unemployment (except revenue measures related thereto)."
+ },
+ {
+  "id": "HSPW-21",
+  "committee_id": "HSPW",
+  "citation": "House Rule X, clause 1(r)(21)",
+  "text": "Water power."
+ },
+ {
+  "id": "HSVR-1",
+  "committee_id": "HSVR",
+  "citation": "House Rule X, clause 1(s)(1)",
+  "text": "Veterans' measures generally."
+ },
+ {
+  "id": "HSVR-2",
+  "committee_id": "HSVR",
+  "citation": "House Rule X, clause 1(s)(2)",
+  "text": "Cemeteries of the United States in which veterans of any war or conflict are or may be buried, whether in the United States or abroad (except cemeteries administered by the Secretary of the Interior)."
+ },
+ {
+  "id": "HSVR-3",
+  "committee_id": "HSVR",
+  "citation": "House Rule X, clause 1(s)(3)",
+  "text": "Compensation, vocational rehabilitation, and education of veterans."
+ },
+ {
+  "id": "HSVR-4",
+  "committee_id": "HSVR",
+  "citation": "House Rule X, clause 1(s)(4)",
+  "text": "Life insurance issued by the Government on account of service in the Armed Forces."
+ },
+ {
+  "id": "HSVR-5",
+  "committee_id": "HSVR",
+  "citation": "House Rule X, clause 1(s)(5)",
+  "text": "Pensions of all the wars of the United States, general and special."
+ },
+ {
+  "id": "HSVR-6",
+  "committee_id": "HSVR",
+  "citation": "House Rule X, clause 1(s)(6)",
+  "text": "Readjustment of servicemembers to civil life."
+ },
+ {
+  "id": "HSVR-7",
+  "committee_id": "HSVR",
+  "citation": "House Rule X, clause 1(s)(7)",
+  "text": "Servicemembers' civil relief."
+ },
+ {
+  "id": "HSVR-8",
+  "committee_id": "HSVR",
+  "citation": "House Rule X, clause 1(s)(8)",
+  "text": "Veterans' hospitals, medical care, and treatment of veterans."
+ },
+ {
+  "id": "HSWM-1",
+  "committee_id": "HSWM",
+  "citation": "House Rule X, clause 1(t)(1)",
+  "text": "Customs revenue, collection districts, and ports of entry and delivery."
+ },
+ {
+  "id": "HSWM-2",
+  "committee_id": "HSWM",
+  "citation": "House Rule X, clause 1(t)(2)",
+  "text": "Reciprocal trade agreements."
+ },
+ {
+  "id": "HSWM-3",
+  "committee_id": "HSWM",
+  "citation": "House Rule X, clause 1(t)(3)",
+  "text": "Revenue measures generally."
+ },
+ {
+  "id": "HSWM-4",
+  "committee_id": "HSWM",
+  "citation": "House Rule X, clause 1(t)(4)",
+  "text": "Revenue measures relating to insular possessions."
+ },
+ {
+  "id": "HSWM-5",
+  "committee_id": "HSWM",
+  "citation": "House Rule X, clause 1(t)(5)",
+  "text": "Bonded debt of the United States, subject to the last sentence of clause 4(f)."
+ },
+ {
+  "id": "HSWM-6",
+  "committee_id": "HSWM",
+  "citation": "House Rule X, clause 1(t)(6)",
+  "text": "Deposit of public monies."
+ },
+ {
+  "id": "HSWM-7",
+  "committee_id": "HSWM",
+  "citation": "House Rule X, clause 1(t)(7)",
+  "text": "Transportation of dutiable goods."
+ },
+ {
+  "id": "HSWM-8",
+  "committee_id": "HSWM",
+  "citation": "House Rule X, clause 1(t)(8)",
+  "text": "Tax exempt foundations and charitable trusts."
+ },
+ {
+  "id": "HSWM-9",
+  "committee_id": "HSWM",
+  "citation": "House Rule X, clause 1(t)(9)",
+  "text": "National social security (except health care and facilities programs that are supported from general revenues as opposed to payroll deductions and except work incentive programs)."
+ }
+]
