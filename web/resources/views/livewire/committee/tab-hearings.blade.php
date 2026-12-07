@@ -23,7 +23,7 @@
             </div>
 
             <div class="space-y-4">
-                @foreach ($hearings['published'] as $mtg)
+                @forelse ($hearings['published'] as $mtg)
                     <article class="bg-white rounded-xl border border-stone-200 p-5 shadow-[0_1px_2px_rgba(0,0,0,0.03)] space-y-3">
                         <div class="flex flex-wrap items-center justify-between gap-2">
                             <div class="flex flex-wrap items-center gap-2">
@@ -77,7 +77,12 @@
                             </div>
                         @endif
                     </article>
-                @endforeach
+                @empty
+                    <div class="bg-white rounded-xl border border-dashed border-stone-300 p-6 text-xs text-zinc-600 space-y-1">
+                        <div class="font-semibold text-zinc-800">No 120th Congress hearings noticed yet</div>
+                        <p>Official hearing and markup notices publish into the <code class="font-mono">house</code> store under House Rule XI, clause 2(g)(3) once the committee organizes in January 2027.</p>
+                    </div>
+                @endforelse
             </div>
         </section>
 
@@ -98,7 +103,7 @@
             </div>
 
             <div class="space-y-3">
-                @foreach ($hearings['party_drafts'] as $draft)
+                @forelse ($hearings['party_drafts'] as $draft)
                     <div class="rounded-xl border p-4 space-y-2 {{ $isMajority ? 'bg-blue-50/40 border-blue-200' : 'bg-red-50/40 border-red-200' }}">
                         <div class="flex items-center justify-between gap-2">
                             <span class="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded {{ $isMajority ? 'bg-blue-200/70 text-blue-950' : 'bg-red-200/70 text-red-950' }}">
@@ -114,7 +119,14 @@
                             <p class="text-xs text-zinc-600 leading-relaxed pt-1 border-t border-black/5">{{ $draft['notes'] }}</p>
                         @endif
                     </div>
-                @endforeach
+                @empty
+                    <div class="rounded-xl border border-dashed p-5 text-xs space-y-1 {{ $isMajority ? 'bg-blue-50/30 border-blue-200 text-blue-950' : 'bg-red-50/30 border-red-200 text-red-950' }}">
+                        <div class="font-semibold">{{ $isMajority ? 'No Majority draft hearings yet' : 'No Minority hearing requests yet' }}</div>
+                        <p class="opacity-80 leading-relaxed">
+                            {{ $isMajority ? 'Pre-notice hearing plans live privately in party_d until formally noticed to the House store.' : 'Rule XI cl. 2(j)(1) minority witness day requests and hearing proposals live privately in party_r.' }}
+                        </p>
+                    </div>
+                @endforelse
             </div>
         </section>
     </div>
@@ -139,6 +151,12 @@
         </div>
 
         <div class="p-5 grid grid-cols-1 md:grid-cols-2 gap-4">
+            @if ($partyWitnesses->isEmpty() && $pubWitnesses->isEmpty())
+                <div class="md:col-span-2 rounded-xl border border-dashed border-stone-300 p-6 text-xs text-zinc-600 space-y-1">
+                    <div class="font-semibold text-zinc-800">No 120th witnesses recorded yet</div>
+                    <p>Published hearing witnesses populate into the <code class="font-mono">house</code> store from official hearing records, while each party’s vetted witness bench stays isolated in <code class="font-mono">{{ $perspective['party_store'] }}</code>.</p>
+                </div>
+            @endif
             {{-- Party Bench Cards First --}}
             @foreach ($partyWitnesses as $w)
                 <div class="rounded-xl border p-4 space-y-2 {{ $isMajority ? 'bg-blue-50/40 border-blue-200' : 'bg-red-50/40 border-red-200' }}">

@@ -114,7 +114,7 @@
             </div>
 
             <div class="space-y-3">
-                @foreach ($workbench['contacts'] as $contact)
+                @forelse ($workbench['contacts'] as $contact)
                     <div class="rounded-xl border p-4 {{ $isMajority ? 'bg-blue-50/40 border-blue-200/80' : 'bg-red-50/40 border-red-200/80' }}">
                         <div class="text-sm font-semibold text-zinc-900">{{ $contact['name'] }}</div>
                         <div class="text-xs font-medium {{ $isMajority ? 'text-blue-800' : 'text-red-800' }} mt-0.5">
@@ -135,7 +135,14 @@
                             @endif
                         </div>
                     </div>
-                @endforeach
+                @empty
+                    <div class="rounded-xl border border-dashed p-5 text-xs space-y-1.5 {{ $isMajority ? 'bg-blue-50/30 border-blue-200 text-blue-950' : 'bg-red-50/30 border-red-200 text-red-950' }}">
+                        <div class="font-semibold">No 120th staff contacts entered yet</div>
+                        <p class="opacity-80 leading-relaxed">
+                            Populated by the incoming {{ $isMajority ? 'Chair’s' : 'Ranking Member’s' }} office inside the isolated <code class="font-mono">{{ $perspective['party_store'] }}</code> store once committee staff are appointed.
+                        </p>
+                    </div>
+                @endforelse
             </div>
         </section>
     </div>
@@ -241,7 +248,10 @@
                     @endif
                 </div>
             @empty
-                <div class="p-6 text-sm text-zinc-500">No bills referred on this branch yet.</div>
+                <div class="p-6 text-xs text-zinc-600 space-y-1">
+                    <div class="font-semibold text-zinc-800">No 120th Congress bills referred yet</div>
+                    <p>Bills populate automatically from the Clerk’s legislative feed after the 120th Congress convenes and adopts House Rules on January 3, 2027.</p>
+                </div>
             @endforelse
         </div>
     </section>

@@ -45,6 +45,7 @@ class CommitteeWorkbenchController extends Controller
 
         $seats = $house->table('committee_seats')
             ->where('branch', $branch)
+            ->where('congress', 119)
             ->whereNull('ended_at')
             ->get()
             ->groupBy('committee_id');
@@ -103,6 +104,26 @@ class CommitteeWorkbenchController extends Controller
 
         $house = DB::connection('house');
         $partyDb = DB::connection($partyStore->connection());
+        $includeSimulated = filter_var($request->query('include_simulated', false), FILTER_VALIDATE_BOOLEAN);
+
+        $simulatedHouseIds = $includeSimulated
+            ? collect()
+            : $house->table('events')
+                ->where('branch', $branch)
+                ->whereRaw("COALESCE((source->>'simulated')::boolean, false) = true")
+                ->pluck('id')
+                ->flip();
+
+        $simulatedPartyIds = $includeSimulated
+            ? collect()
+            : $partyDb->table('events')
+                ->where('branch', $branch)
+                ->whereRaw("COALESCE((source->>'simulated')::boolean, false) = true")
+                ->pluck('id')
+                ->flip();
+
+        $isRealHouse = fn (?string $eventId): bool => $includeSimulated || ($eventId !== null && ! $simulatedHouseIds->has($eventId));
+        $isRealParty = fn (?string $eventId): bool => $includeSimulated || ($eventId !== null && ! $simulatedPartyIds->has($eventId));
 
         $committee = $house->table('committees')
             ->where('branch', $branch)
@@ -125,6 +146,7 @@ class CommitteeWorkbenchController extends Controller
             ->where('committee_id', $id)
             ->orderBy('id')
             ->get()
+            ->filter(fn ($c) => $isRealParty($c->basis_event_id))
             ->map(fn ($c) => (array) $c + ['store' => $partyStore->value, 'visibility' => 'party'])
             ->values();
 
@@ -133,7 +155,10 @@ class CommitteeWorkbenchController extends Controller
             ->where('branch', $branch)
             ->orderByDesc('effective_at')
             ->get()
-            ->filter(function ($r) use ($id) {
+            ->filter(function ($r) use ($id, $isRealHouse) {
+                if (! $isRealHouse($r->event_id)) {
+                    return false;
+                }
                 $list = self::json($r->committees) ?? [];
 
                 return collect($list)->contains('committee_id', $id);
@@ -143,13 +168,21 @@ class CommitteeWorkbenchController extends Controller
         $billIds = $referrals->pluck('bill_id')->unique()->values()->all();
         $billsById = $billIds === []
             ? collect()
-            : $house->table('bills')->where('branch', $branch)->whereIn('id', $billIds)->get()->keyBy('id');
+            : $house->table('bills')
+                ->where('branch', $branch)
+                ->whereIn('id', $billIds)
+                ->get()
+                ->filter(fn ($b) => $isRealHouse($b->basis_event_id))
+                ->keyBy('id');
+        $billIds = $billsById->keys()->all();
 
         $subReferrals = $house->table('committee_subcommittee_referrals')
             ->where('branch', $branch)
             ->where('committee_id', $id)
             ->orderByDesc('effective_at')
-            ->get();
+            ->get()
+            ->filter(fn ($sr) => $isRealHouse($sr->event_id))
+            ->values();
 
         $subNameById = $subcommitteesRaw->pluck('name', 'id');
 
@@ -217,14 +250,22 @@ class CommitteeWorkbenchController extends Controller
             ];
         })->values();
 
-        // 3. Rule X Jurisdiction Guide
-        $jurisdiction = $house->table('jurisdiction_entries')
-            ->where('branch', $branch)
+        // 3. Rule X Jurisdiction Guide (use real 119th Rules baseline when excluding simulated rules)
+        $jurisdictionQuery = $house->table('jurisdiction_entries')
+            ->where('branch', $includeSimulated ? $branch : Ledger::MAIN)
             ->where('committee_id', $id)
             ->whereNull('superseded_at')
             ->orderBy('id')
-            ->get()
-            ->values();
+            ->get();
+        if ($jurisdictionQuery->isEmpty() && ! $includeSimulated) {
+            $jurisdictionQuery = $house->table('jurisdiction_entries')
+                ->where('branch', $branch)
+                ->where('committee_id', $id)
+                ->whereNull('superseded_at')
+                ->orderBy('id')
+                ->get();
+        }
+        $jurisdiction = $jurisdictionQuery->values();
 
         // 4. Committee Roster, Seniority & 2026 Election Transition Impact
         $roster = $this->buildRoster($house, $branch, $id);
@@ -235,6 +276,7 @@ class CommitteeWorkbenchController extends Controller
             ->where('committee_id', $id)
             ->orderBy('scheduled_at')
             ->get()
+            ->filter(fn ($m) => $isRealHouse($m->basis_event_id))
             ->map(fn ($m) => [
                 'id' => $m->id,
                 'subcommittee_id' => $m->subcommittee_id,
@@ -259,6 +301,7 @@ class CommitteeWorkbenchController extends Controller
             ->where('committee_id', $id)
             ->orderBy('target_date')
             ->get()
+            ->filter(fn ($m) => $isRealParty($m->basis_event_id))
             ->map(fn ($m) => [
                 'id' => $m->id,
                 'subcommittee_id' => $m->subcommittee_id,
@@ -279,6 +322,7 @@ class CommitteeWorkbenchController extends Controller
             ->where('committee_id', $id)
             ->orderBy('name')
             ->get()
+            ->filter(fn ($w) => $isRealHouse($w->basis_event_id))
             ->map(fn ($w) => [
                 'id' => $w->id,
                 'subcommittee_id' => $w->subcommittee_id,
@@ -299,6 +343,7 @@ class CommitteeWorkbenchController extends Controller
             ->where('committee_id', $id)
             ->orderBy('name')
             ->get()
+            ->filter(fn ($w) => $isRealParty($w->basis_event_id))
             ->map(fn ($w) => [
                 'id' => $w->id,
                 'subcommittee_id' => $w->subcommittee_id,
@@ -314,12 +359,13 @@ class CommitteeWorkbenchController extends Controller
                 'visibility' => 'party',
             ])->values();
 
-        // 7. Oversight Feeds & Letters (prefer real live observations when present for a feed kind)
+        // 7. Oversight Feeds & Letters (live real observations only unless include_simulated=true)
         $oversightItems = $house->table('committee_oversight_items')
             ->where('branch', $branch)
             ->where('committee_id', $id)
             ->orderByDesc('item_date')
             ->get()
+            ->filter(fn ($item) => $isRealHouse($item->basis_event_id))
             ->map(function ($item) {
                 $metadata = self::json($item->metadata) ?? [];
 
@@ -343,7 +389,7 @@ class CommitteeWorkbenchController extends Controller
                 ];
             });
 
-        $selectFeed = function (string $kind) use ($oversightItems) {
+        $selectFeed = function (string $kind) use ($oversightItems, $includeSimulated) {
             $subset = $oversightItems->where('kind', $kind);
             $live = $subset->where('live', true);
             if (in_array($kind, ['gao_report', 'crs_report', 'cbo_report'], true)) {
@@ -357,6 +403,10 @@ class CommitteeWorkbenchController extends Controller
                 })->take(4);
             }
 
+            if (! $includeSimulated) {
+                return $live->values();
+            }
+
             return ($live->isNotEmpty() ? $live : $subset)->values();
         };
 
@@ -365,6 +415,7 @@ class CommitteeWorkbenchController extends Controller
             ->where('committee_id', $id)
             ->orderByDesc('sent_on')
             ->get()
+            ->filter(fn ($l) => $isRealHouse($l->basis_event_id))
             ->map(fn ($l) => [
                 'id' => $l->id,
                 'subject' => $l->subject,
@@ -387,6 +438,7 @@ class CommitteeWorkbenchController extends Controller
             ->where('committee_id', $id)
             ->orderByDesc('sent_on')
             ->get()
+            ->filter(fn ($l) => $isRealParty($l->basis_event_id))
             ->map(fn ($l) => [
                 'id' => $l->id,
                 'subject' => $l->subject,
@@ -518,10 +570,13 @@ class CommitteeWorkbenchController extends Controller
         $seats = $house->table('committee_seats')
             ->where('branch', $branch)
             ->where('committee_id', $committeeId)
+            ->where('congress', 119)
             ->whereNull('ended_at')
             ->orderBy('party')
             ->orderBy('rank')
-            ->get();
+            ->get()
+            ->unique('person_id')
+            ->values();
 
         $personIds = $seats->pluck('person_id')->unique()->values()->all();
         $people = $personIds === []

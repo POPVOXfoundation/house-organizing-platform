@@ -138,7 +138,7 @@
                                 {{ $committee['id'] }}
                             </span>
                             <span class="text-xs text-zinc-500 capitalize">
-                                {{ str_replace('_', ' ', $committee['kind']) }} Committee · 120th Congress Scenario
+                                {{ str_replace('_', ' ', $committee['kind']) }} Committee · 120th Congress Organizing
                             </span>
                             @if (! empty($committee['url']))
                                 <a href="{{ $committee['url'] }}" target="_blank" rel="noopener" class="text-xs text-zinc-500 hover:text-zinc-900 underline">
@@ -227,7 +227,7 @@
         <footer class="border-t border-stone-200 bg-white mt-auto">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-wrap items-center justify-between gap-2 text-xs text-zinc-500">
                 <div>
-                    POPVOX Foundation · Apache 2.0 Reference Architecture · Real 119th House record &amp; 2026 election results paired with simulated 120th organizing scenario (<code class="font-mono">{{ $meta['branch'] ?? '120-organizing' }}</code>).
+                    POPVOX Foundation · Apache 2.0 Reference Architecture · Real 119th House record, 2026 election results, and live public oversight feeds (Federal Register, CourtListener, GAO, CRS &amp; CBO) · Zero fictional data.
                 </div>
                 <div>
                     Read-only public demonstration · No login · No user data retained

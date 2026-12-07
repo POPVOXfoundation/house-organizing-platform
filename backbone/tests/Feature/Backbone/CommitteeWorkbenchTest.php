@@ -126,8 +126,19 @@ test('committee workbench API returns isolated D vs R views on scenario branches
         ->json('data');
     expect(collect($overview)->pluck('id'))->toContain('HSIF');
 
-    // Democratic (Majority) view reads house + party_d only.
-    $d = $this->getJson('/api/v1/committees/HSIF/workbench?branch='.World::BRANCH.'&view=D')
+    // By default (public mode), simulated/fictional records are excluded.
+    $realOnly = $this->getJson('/api/v1/committees/HSIF/workbench?branch='.World::BRANCH.'&view=D')
+        ->assertOk()
+        ->json('data');
+    expect($realOnly['contacts'])->toBeEmpty()
+        ->and($realOnly['bills'])->toBeEmpty()
+        ->and($realOnly['hearings']['published'])->toBeEmpty()
+        ->and($realOnly['witnesses']['published'])->toBeEmpty()
+        ->and($realOnly['oversight']['letters']['committee'])->toBeEmpty()
+        ->and($realOnly['oversight']['letters']['party'])->toBeEmpty();
+
+    // Democratic (Majority) view with include_simulated=1 reads house + party_d only.
+    $d = $this->getJson('/api/v1/committees/HSIF/workbench?branch='.World::BRANCH.'&view=D&include_simulated=1')
         ->assertOk()
         ->json();
 
@@ -146,8 +157,8 @@ test('committee workbench API returns isolated D vs R views on scenario branches
         ->and($d['data']['hearings']['party_drafts'][0]['store'])->toBe('party_d')
         ->and($d['data']['knowledge_base']['party_memos'][0]['store'])->toBe('party_d');
 
-    // Republican (Minority) view reads house + party_r only and marks Chair acts read-only.
-    $r = $this->getJson('/api/v1/committees/HSIF/workbench?branch='.World::BRANCH.'&view=R')
+    // Republican (Minority) view with include_simulated=1 reads house + party_r only and marks Chair acts read-only.
+    $r = $this->getJson('/api/v1/committees/HSIF/workbench?branch='.World::BRANCH.'&view=R&include_simulated=1')
         ->assertOk()
         ->json();
 
@@ -166,4 +177,26 @@ test('committee workbench API returns isolated D vs R views on scenario branches
 
     // Anonymous party workbench access on main is strictly refused.
     $this->getJson('/api/v1/committees/HSIF/workbench?branch=main&view=D')->assertForbidden();
+});
+
+test('roster shows each 119th member once even when 120th seats also exist', function () {
+    $observer = app(\App\Ingest\Observer::class);
+    $now = \Carbon\CarbonImmutable::parse('2027-01-10T12:00:00Z');
+    foreach ([119, 120] as $congress) {
+        $observer->observe('committee.members_elected', 'committee_roster', "HSIF:{$congress}", [
+            'committee_id' => 'HSIF',
+            'members' => [
+                ['person_id' => World::MEMBER_D, 'party' => 'D', 'rank' => 1, 'position' => $congress === 119 ? 'ranking_member' : 'chair'],
+                ['person_id' => World::MEMBER_R, 'party' => 'R', 'rank' => 1, 'position' => $congress === 119 ? 'chair' : 'ranking_member'],
+            ],
+        ], ['system' => 'simulated-clerk-feed', 'simulated' => true], $now->addMinutes($congress), [], World::BRANCH, $congress);
+    }
+
+    $roster = $this->getJson('/api/v1/committees/HSIF/workbench?branch='.World::BRANCH.'&view=D')
+        ->assertOk()
+        ->json('data.roster');
+
+    expect($roster['democratic'])->toHaveCount(1)
+        ->and($roster['republican'])->toHaveCount(1)
+        ->and($roster['republican'][0]['position_119'])->toBe('chair');
 });

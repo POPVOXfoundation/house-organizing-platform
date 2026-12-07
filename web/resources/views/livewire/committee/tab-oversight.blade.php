@@ -43,6 +43,12 @@
             </div>
 
             <div class="divide-y divide-stone-100">
+                @if (empty($oversight['letters']['party']) && empty($oversight['letters']['committee']))
+                    <div class="p-6 text-xs text-zinc-600 space-y-1">
+                        <div class="font-semibold text-zinc-800">No 120th Congress oversight letters logged yet</div>
+                        <p>Official bipartisan and full-committee letters record in the <code class="font-mono">house</code> store; {{ $perspective['party_name'] }} oversight letters and response tracking stay isolated in <code class="font-mono">{{ $perspective['party_store'] }}</code>.</p>
+                    </div>
+                @endif
                 {{-- Party-Isolated Letters First --}}
                 @foreach ($oversight['letters']['party'] as $ltr)
                     <div class="p-5 {{ $isMajority ? 'bg-blue-50/30' : 'bg-red-50/30' }}">
@@ -176,7 +182,11 @@
                                 </div>
                             </div>
                         </div>
-                    @endforeach
+                    @empty
+                        <div class="p-5 text-xs text-zinc-500">
+                            Mandated executive branch reporting deadlines populate from the Clerk’s <em>Reports to Be Made to Congress</em> (H. Doc. 119-4) once ingested for this committee.
+                        </div>
+                    @endforelse
                 </div>
             </section>
         @endif
@@ -228,7 +238,11 @@
                                 @endif
                             </div>
                         </div>
-                    @endforeach
+                    @empty
+                        <div class="p-5 text-xs text-zinc-500">
+                            Mandated executive branch reporting deadlines populate from the Clerk’s <em>Reports to Be Made to Congress</em> (H. Doc. 119-4) once ingested for this committee.
+                        </div>
+                    @endforelse
                 </div>
             </section>
         @endif
@@ -244,7 +258,7 @@
                     <span class="text-[11px] font-mono text-zinc-500">statutory-reports</span>
                 </div>
                 <div class="divide-y divide-stone-100">
-                    @foreach ($oversight['reports_due'] as $rpt)
+                    @forelse ($oversight['reports_due'] as $rpt)
                         <div class="p-4 space-y-1.5">
                             <div class="flex flex-wrap items-center justify-between gap-2">
                                 <div class="flex items-center gap-1.5">
@@ -262,7 +276,11 @@
                                 Due: {{ $rpt['due_date'] }} · Frequency: {{ $rpt['metadata']['frequency'] ?? 'Mandated' }}
                             </div>
                         </div>
-                    @endforeach
+                    @empty
+                        <div class="p-5 text-xs text-zinc-500">
+                            Mandated executive branch reporting deadlines populate from the Clerk’s <em>Reports to Be Made to Congress</em> (H. Doc. 119-4) once ingested for this committee.
+                        </div>
+                    @endforelse
                 </div>
             </section>
         @endif
@@ -319,7 +337,11 @@
                                 @endif
                             </div>
                         </div>
-                    @endforeach
+                    @empty
+                        <div class="p-5 text-xs text-zinc-500">
+                            Mandated executive branch reporting deadlines populate from the Clerk’s <em>Reports to Be Made to Congress</em> (H. Doc. 119-4) once ingested for this committee.
+                        </div>
+                    @endforelse
                 </div>
             </section>
         @endif
