@@ -309,7 +309,12 @@
               <span class="text-[11px] font-mono px-2 py-0.5 rounded ${isMajority ? 'bg-blue-50 text-blue-800 border border-blue-200' : 'bg-red-50 text-red-800 border border-red-200'}">${esc(p.party_store)}</span>
             </div>
             <div class="space-y-3">
-              ${(wb.contacts || []).map((ct) => `
+              ${(wb.contacts || []).length === 0 ? `
+                <div class="rounded-xl border border-dashed p-5 text-xs space-y-1.5 ${isMajority ? 'bg-blue-50/30 border-blue-200 text-blue-950' : 'bg-red-50/30 border-red-200 text-red-950'}">
+                  <div class="font-semibold">No 120th staff contacts entered yet</div>
+                  <p class="opacity-80 leading-relaxed">Populated by the incoming ${isMajority ? 'Chair’s' : 'Ranking Member’s'} office inside the isolated <code class="font-mono">${esc(p.party_store)}</code> store once committee staff are appointed.</p>
+                </div>
+              ` : (wb.contacts || []).map((ct) => `
                 <div class="rounded-xl border p-4 ${isMajority ? 'bg-blue-50/40 border-blue-200/80' : 'bg-red-50/40 border-red-200/80'}">
                   <div class="text-sm font-semibold text-zinc-900">${esc(ct.name)}</div>
                   <div class="text-xs font-medium ${isMajority ? 'text-blue-800' : 'text-red-800'} mt-0.5">${esc(ct.role_title)}</div>
@@ -334,7 +339,7 @@
             <span class="text-xs font-mono text-zinc-500">${wb.bills.length} bills on scenario branch</span>
           </div>
           <div class="divide-y divide-stone-100">
-            ${wb.bills.length === 0 ? `<div class="p-6 text-sm text-zinc-500">No bills referred on this branch yet.</div>` : wb.bills.map((bill) => `
+            ${wb.bills.length === 0 ? `<div class="p-6 text-xs text-zinc-600 space-y-1"><div class="font-semibold text-zinc-800">No 120th Congress bills referred yet</div><p>Bills populate automatically from the Clerk’s legislative feed after the 120th Congress convenes and adopts House Rules on January 3, 2027.</p></div>` : wb.bills.map((bill) => `
               <div class="p-5 space-y-3">
                 <div class="flex flex-wrap items-start justify-between gap-3">
                   <div>
@@ -537,7 +542,12 @@
               <span class="text-xs font-mono text-zinc-500">store: house · public</span>
             </div>
             <div class="space-y-4">
-              ${(wb.hearings.published || []).map((m) => `
+              ${(wb.hearings.published || []).length === 0 ? `
+                <div class="bg-white rounded-xl border border-dashed border-stone-300 p-6 text-xs text-zinc-600 space-y-1">
+                  <div class="font-semibold text-zinc-800">No 120th Congress hearings noticed yet</div>
+                  <p>Official hearing and markup notices publish into the <code class="font-mono">house</code> store under House Rule XI, clause 2(g)(3) once the committee organizes in January 2027.</p>
+                </div>
+              ` : (wb.hearings.published || []).map((m) => `
                 <article class="bg-white rounded-xl border border-stone-200 p-5 shadow-[0_1px_2px_rgba(0,0,0,0.03)] space-y-3">
                   <div class="flex flex-wrap items-center justify-between gap-2">
                     <div class="flex flex-wrap items-center gap-2">
@@ -587,7 +597,12 @@
               <span class="text-[11px] font-mono px-2 py-0.5 rounded ${isMajority ? 'bg-blue-50 text-blue-800 border border-blue-200' : 'bg-red-50 text-red-800 border border-red-200'}">${esc(p.party_store)}</span>
             </div>
             <div class="space-y-3">
-              ${(wb.hearings.party_drafts || []).map((d) => `
+              ${(wb.hearings.party_drafts || []).length === 0 ? `
+                <div class="rounded-xl border border-dashed p-5 text-xs space-y-1 ${isMajority ? 'bg-blue-50/30 border-blue-200 text-blue-950' : 'bg-red-50/30 border-red-200 text-red-950'}">
+                  <div class="font-semibold">${isMajority ? 'No Majority draft hearings yet' : 'No Minority hearing requests yet'}</div>
+                  <p class="opacity-80 leading-relaxed">${isMajority ? 'Pre-notice hearing plans live privately in party_d until formally noticed to the House store.' : 'Rule XI cl. 2(j)(1) minority witness day requests and hearing proposals live privately in party_r.'}</p>
+                </div>
+              ` : (wb.hearings.party_drafts || []).map((d) => `
                 <div class="rounded-xl border p-4 space-y-2 ${isMajority ? 'bg-blue-50/40 border-blue-200' : 'bg-red-50/40 border-red-200'}">
                   <div class="flex items-center justify-between gap-2">
                     <span class="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded ${isMajority ? 'bg-blue-200/70 text-blue-950' : 'bg-red-200/70 text-red-950'}">${esc(titleCase(d.status))}</span>
@@ -613,6 +628,12 @@
             </div>
           </div>
           <div class="p-5 grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${(partyW.length === 0 && pubW.length === 0) ? `
+              <div class="md:col-span-2 rounded-xl border border-dashed border-stone-300 p-6 text-xs text-zinc-600 space-y-1">
+                <div class="font-semibold text-zinc-800">No 120th witnesses recorded yet</div>
+                <p>Published hearing witnesses populate into the <code class="font-mono">house</code> store from official hearing records, while each party’s vetted witness bench stays isolated in <code class="font-mono">${esc(p.party_store)}</code>.</p>
+              </div>
+            ` : ''}
             ${partyW.map((w) => `
               <div class="rounded-xl border p-4 space-y-2 ${isMajority ? 'bg-blue-50/40 border-blue-200' : 'bg-red-50/40 border-red-200'}">
                 <div class="flex items-center justify-between gap-2">
@@ -698,6 +719,12 @@
               <p class="text-xs text-zinc-600 mt-0.5">Registers letters requesting agency information, due dates, and whether/when responses arrive — separating official full-committee letters (<code class="font-mono">house</code>) from ${esc(p.party_name)} correspondence (<code class="font-mono">${esc(p.party_store)}</code>).</p>
             </div>
             <div class="divide-y divide-stone-100">
+              ${(o.letters.party.length === 0 && o.letters.committee.length === 0) ? `
+                <div class="p-6 text-xs text-zinc-600 space-y-1">
+                  <div class="font-semibold text-zinc-800">No 120th Congress oversight letters logged yet</div>
+                  <p>Official bipartisan and full-committee letters record in the <code class="font-mono">house</code> store; ${esc(p.party_name)} oversight letters and response tracking stay isolated in <code class="font-mono">${esc(p.party_store)}</code>.</p>
+                </div>
+              ` : ''}
               ${(o.letters.party || []).map((l) => `
                 <div class="p-5 ${isMajority ? 'bg-blue-50/30' : 'bg-red-50/30'}">
                   <div class="flex flex-wrap items-start justify-between gap-3">
@@ -808,7 +835,7 @@
                 <span class="text-[11px] font-mono text-zinc-500">statutory-reports</span>
               </div>
               <div class="divide-y divide-stone-100">
-                ${o.reports_due.map((r) => `
+                ${o.reports_due.length === 0 ? `<div class="p-5 text-xs text-zinc-500">Mandated executive branch reporting deadlines populate from the Clerk’s <em>Reports to Be Made to Congress</em> (H. Doc. 119-4) once ingested for this committee.</div>` : o.reports_due.map((r) => `
                   <div class="p-4 space-y-1.5">
                     <div class="flex flex-wrap items-center justify-between gap-2">
                       <div class="flex items-center gap-1.5"><span class="font-mono text-xs text-zinc-700">${esc(r.external_id)}</span><span class="text-[10px] font-medium px-1.5 py-0.5 rounded bg-stone-100 text-zinc-500">Scenario</span></div>
@@ -831,7 +858,7 @@
                 <span class="text-[11px] font-mono text-zinc-500">gao.gov</span>
               </div>
               <div class="divide-y divide-stone-100">
-                ${o.gao_reports.map((g) => `
+                ${o.gao_reports.length === 0 ? `<div class="p-5 text-xs text-zinc-500">No recent GAO reports matched this committee’s jurisdiction keywords in the latest RSS feed.</div>` : o.gao_reports.map((g) => `
                   <div class="p-4 space-y-1.5">
                     <div class="flex flex-wrap items-center justify-between gap-2">
                       <div class="flex items-center gap-1.5"><span class="font-mono text-xs font-semibold text-zinc-800">${esc(g.external_id)}</span>${liveBadge(g)}</div>
@@ -974,7 +1001,7 @@
       <footer class="border-t border-stone-200 bg-white mt-auto">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-wrap items-center justify-between gap-2 text-xs text-zinc-500">
           <div>
-            POPVOX Foundation · Apache 2.0 Reference Architecture · Real 119th House record, 2026 election results, and live public oversight feeds paired with simulated 120th organizing scenario (<code class="font-mono">120-organizing</code>).
+            POPVOX Foundation · Apache 2.0 Reference Architecture · Real 119th House record, 2026 election results, and live public oversight feeds (Federal Register, CourtListener, GAO, CRS &amp; CBO) · Zero fictional data.
           </div>
           <div class="flex items-center gap-4">
             <span>Read-only public explorer · No login · Zero data retained</span>
@@ -1083,7 +1110,7 @@
             <div>
               <div class="flex flex-wrap items-center gap-2">
                 <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-stone-100 text-zinc-700 border border-stone-200">${esc(c.id)}</span>
-                <span class="text-xs text-zinc-500">${esc(titleCase(c.kind))} Committee · 120th Congress Scenario</span>
+                <span class="text-xs text-zinc-500">${esc(titleCase(c.kind))} Committee · 120th Congress Organizing</span>
                 ${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener" class="text-xs text-zinc-500 hover:text-zinc-900 underline">Official House Site ↗</a>` : ''}
               </div>
               <h1 class="mt-2 text-2xl sm:text-3xl font-semibold text-zinc-900 tracking-tight">${esc(c.name)}</h1>
