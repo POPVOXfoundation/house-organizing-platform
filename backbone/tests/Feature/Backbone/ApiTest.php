@@ -33,7 +33,7 @@ function seedAdviceAndAgreements(): array
 test('the act type registry describes each act and its authority', function () {
     $types = collect($this->getJson('/api/v1/act-types')->assertOk()->json('data'))->keyBy('name');
 
-    expect($types)->toHaveCount(8)
+    expect($types)->toHaveCount(13)
         ->and($types['referral.made']['authority']['citation'])->toBe('House Rule XII, clause 2')
         ->and($types['referral.made']['delegable_by'])->toBe('speaker')
         ->and($types['referral.recommended']['event_class'])->toBe('professional_recommendation')

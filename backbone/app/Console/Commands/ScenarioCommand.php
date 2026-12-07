@@ -12,7 +12,7 @@ use Illuminate\Console\Command;
  */
 class ScenarioCommand extends Command
 {
-    protected $signature = 'scenario {action : start, advance or reset} {step? : For advance: opening-day} {--branch=120-organizing}';
+    protected $signature = 'scenario {action : start, advance or reset} {step? : For advance: opening-day or committee-workbench} {--branch=120-organizing}';
 
     protected $description = 'Manage the simulated 120th Congress scenario branch';
 

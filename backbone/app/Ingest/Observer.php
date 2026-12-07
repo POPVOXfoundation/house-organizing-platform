@@ -47,7 +47,7 @@ class Observer
         return $this->ledger->append($store, new EventDraft(
             eventClass: EventClass::SourceObservation,
             actionType: $actionType,
-            authorityDomain: AuthorityDomain::House,
+            authorityDomain: $store === Store::House ? AuthorityDomain::House : AuthorityDomain::Party,
             objectType: $objectType,
             objectId: $objectId,
             payload: $payload,

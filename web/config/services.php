@@ -14,6 +14,11 @@ return [
     |
     */
 
+    'backbone' => [
+        'url' => rtrim((string) env('BACKBONE_URL', 'http://127.0.0.1:8001'), '/'),
+        'branch' => (string) env('BACKBONE_BRANCH', '120-organizing'),
+    ],
+
     'postmark' => [
         'key' => env('POSTMARK_API_KEY'),
     ],

@@ -16,7 +16,10 @@ class HouseProjector implements Projector
 {
     public const TABLES = [
         'congress_state', 'people', 'offices', 'role_terms', 'delegations', 'committees',
-        'jurisdiction_entries', 'committee_seats', 'bills', 'referrals', 'election_results', 'calendar_events',
+        'jurisdiction_entries', 'committee_seats', 'bills', 'referrals', 'committee_subcommittee_referrals',
+        'committee_scheduled_meetings', 'committee_witnesses', 'committee_oversight_items',
+        'committee_oversight_letters', 'committee_knowledge_entries',
+        'election_results', 'calendar_events',
     ];
 
     public function supports(Store $store): bool
@@ -99,6 +102,53 @@ class HouseProjector implements Projector
                 'status' => 'introduced', 'basis_event_id' => $event->id,
             ]),
             'referral.made' => $this->referralMade($event, $branch),
+            'subcommittee.referral_made' => $this->db()->table('committee_subcommittee_referrals')->insert([
+                'branch' => $branch, 'event_id' => $event->id, 'committee_id' => $p['committee_id'],
+                'subcommittee_id' => $p['subcommittee_id'], 'bill_id' => $p['bill_id'],
+                'bill_version' => (int) ($p['bill_version'] ?? 1), 'note' => $p['note'] ?? null,
+                'effective_at' => $this->time($event->effectiveAt),
+            ]),
+            'committee.meeting_published' => $this->upsert('committee_scheduled_meetings', ['branch', 'id'], [
+                'branch' => $branch, 'id' => $p['meeting_id'] ?? $event->objectId, 'committee_id' => $p['committee_id'],
+                'subcommittee_id' => $p['subcommittee_id'] ?? null, 'kind' => $p['kind'], 'title' => $p['title'],
+                'scheduled_at' => $p['scheduled_at'], 'location' => $p['location'], 'status' => $p['status'] ?? 'noticed',
+                'notice_published_at' => $p['notice_published_at'] ?? $this->time($event->effectiveAt),
+                'rule_citation' => $p['rule_citation'] ?? 'House Rule XI, clause 2(g)(3)',
+                'witnesses' => json_encode($p['witnesses'] ?? []), 'documents' => json_encode($p['documents'] ?? []),
+                'summary' => $p['summary'] ?? null, 'basis_event_id' => $event->id,
+            ]),
+            'witness.recorded' => $this->upsert('committee_witnesses', ['branch', 'id'], [
+                'branch' => $branch, 'id' => $event->objectId, 'committee_id' => $p['committee_id'],
+                'subcommittee_id' => $p['subcommittee_id'] ?? null, 'name' => $p['name'], 'title' => $p['title'],
+                'organization' => $p['organization'], 'category' => $p['category'], 'bio' => $p['bio'] ?? null,
+                'topics' => json_encode($p['topics'] ?? []), 'appearances' => json_encode($p['appearances'] ?? []),
+                'basis_event_id' => $event->id,
+            ]),
+            'oversight.item_observed' => $this->upsert('committee_oversight_items', ['branch', 'id'], [
+                'branch' => $branch, 'id' => $event->objectId, 'committee_id' => $p['committee_id'],
+                'subcommittee_id' => $p['subcommittee_id'] ?? null, 'kind' => $p['kind'],
+                'source_system' => $p['source_system'], 'external_id' => $p['external_id'], 'title' => $p['title'],
+                'agency_or_court' => $p['agency_or_court'], 'status' => $p['status'],
+                'item_date' => $p['item_date'] ?? null, 'due_date' => $p['due_date'] ?? null,
+                'url' => $p['url'] ?? null, 'summary' => $p['summary'] ?? null,
+                'jurisdiction_citation' => $p['jurisdiction_citation'] ?? null,
+                'metadata' => json_encode($p['metadata'] ?? []), 'basis_event_id' => $event->id,
+            ]),
+            'oversight.letter_recorded' => $this->upsert('committee_oversight_letters', ['branch', 'id'], [
+                'branch' => $branch, 'id' => $p['letter_id'] ?? $event->objectId, 'committee_id' => $p['committee_id'],
+                'subcommittee_id' => $p['subcommittee_id'] ?? null, 'subject' => $p['subject'],
+                'recipient' => $p['recipient'], 'recipient_agency' => $p['recipient_agency'],
+                'signatories' => json_encode($p['signatories'] ?? []), 'bipartisan' => (bool) ($p['bipartisan'] ?? false),
+                'sent_on' => $p['sent_on'], 'due_on' => $p['due_on'] ?? null,
+                'response_status' => $p['response_status'], 'responded_on' => $p['responded_on'] ?? null,
+                'summary' => $p['summary'] ?? null, 'basis_event_id' => $event->id,
+            ]),
+            'knowledge.entry_recorded' => $this->upsert('committee_knowledge_entries', ['branch', 'id'], [
+                'branch' => $branch, 'id' => $event->objectId, 'committee_id' => $p['committee_id'],
+                'category' => $p['category'], 'title' => $p['title'], 'citation' => $p['citation'] ?? null,
+                'summary' => $p['summary'], 'body' => $p['body'], 'tags' => json_encode($p['tags'] ?? []),
+                'effective_date' => $p['effective_date'] ?? null, 'basis_event_id' => $event->id,
+            ]),
             'election.result_reported' => $this->upsert('election_results', ['branch', 'id'], [
                 'branch' => $branch, 'id' => $event->objectId, 'congress' => $event->congress,
                 'state' => $p['state'], 'district' => $p['district'], 'status' => $p['status'],

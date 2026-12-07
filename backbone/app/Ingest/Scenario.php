@@ -33,7 +33,11 @@ class Scenario
         ['persona:hsif-clerk', 'Energy and Commerce Committee Clerk (fictional)', 'committee:HSIF', 'clerk'],
     ];
 
-    public function __construct(protected Ledger $ledger, protected Observer $observer) {}
+    public function __construct(
+        protected Ledger $ledger,
+        protected Observer $observer,
+        protected CommitteeScenario $committeeScenario,
+    ) {}
 
     public function start(string $name = self::DEFAULT): array
     {
@@ -70,7 +74,8 @@ class Scenario
 
         return match ($step) {
             'opening-day' => $this->openingDay($name),
-            default => throw new InvalidArgumentException("Unknown scenario step [{$step}]. Known steps: opening-day."),
+            'committee-workbench' => $this->committeeScenario->populate($name),
+            default => throw new InvalidArgumentException("Unknown scenario step [{$step}]. Known steps: opening-day, committee-workbench."),
         };
     }
 

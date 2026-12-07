@@ -19,15 +19,18 @@ class PartyProjector implements Projector
         return $store !== Store::House;
     }
 
-    /** A party's drafts are office-local records; its decisions are party acts. */
+    /** A party's drafts are office-local records; its decisions are party acts; simulated feeds enter as observations. */
     public function accepts(EventClass $class): bool
     {
-        return in_array($class, [EventClass::OfficeLocalRecord, EventClass::AuthorizedAct], true);
+        return in_array($class, [EventClass::OfficeLocalRecord, EventClass::AuthorizedAct, EventClass::SourceObservation], true);
     }
 
     public function reset(Store $store, string $branch): void
     {
-        foreach (['slate_entries', 'delegations'] as $table) {
+        foreach ([
+            'slate_entries', 'delegations', 'committee_contacts', 'party_meetings',
+            'party_witnesses', 'party_oversight_letters', 'party_knowledge_entries',
+        ] as $table) {
             $this->db($store)->table($table)->where('branch', $branch)->delete();
         }
     }
@@ -54,6 +57,40 @@ class PartyProjector implements Projector
             ]),
             'delegation.revoked' => $db->table('delegations')->where('branch', $branch)->where('id', $p['delegation_id'])
                 ->update(['revoked_at' => $event->effectiveAt->format('Y-m-d H:i:s.uP')]),
+            'committee.contact_recorded' => $db->table('committee_contacts')->upsert([[
+                'branch' => $branch, 'id' => $event->objectId, 'committee_id' => $p['committee_id'],
+                'subcommittee_id' => $p['subcommittee_id'] ?? null, 'name' => $p['name'],
+                'role_title' => $p['role_title'], 'email' => $p['email'] ?? null,
+                'phone' => $p['phone'] ?? null, 'room' => $p['room'] ?? null,
+                'portfolio' => $p['portfolio'] ?? null, 'basis_event_id' => $event->id,
+            ]], ['branch', 'id'], ['name', 'role_title', 'email', 'phone', 'room', 'portfolio', 'basis_event_id']),
+            'party.meeting_drafted' => $db->table('party_meetings')->upsert([[
+                'branch' => $branch, 'id' => $event->objectId, 'committee_id' => $p['committee_id'],
+                'subcommittee_id' => $p['subcommittee_id'] ?? null, 'kind' => $p['kind'], 'title' => $p['title'],
+                'target_date' => $p['target_date'] ?? null, 'status' => $p['status'],
+                'notes' => $p['notes'] ?? null, 'basis_event_id' => $event->id,
+            ]], ['branch', 'id'], ['kind', 'title', 'target_date', 'status', 'notes', 'basis_event_id']),
+            'party.witness_recorded' => $db->table('party_witnesses')->upsert([[
+                'branch' => $branch, 'id' => $event->objectId, 'committee_id' => $p['committee_id'],
+                'subcommittee_id' => $p['subcommittee_id'] ?? null, 'name' => $p['name'], 'title' => $p['title'],
+                'organization' => $p['organization'], 'category' => $p['category'], 'status' => $p['status'],
+                'topics' => json_encode($p['topics'] ?? []), 'notes' => $p['notes'] ?? null,
+                'basis_event_id' => $event->id,
+            ]], ['branch', 'id'], ['name', 'title', 'organization', 'category', 'status', 'topics', 'notes', 'basis_event_id']),
+            'party.oversight_letter_recorded' => $db->table('party_oversight_letters')->upsert([[
+                'branch' => $branch, 'id' => $p['letter_id'] ?? $event->objectId, 'committee_id' => $p['committee_id'],
+                'subcommittee_id' => $p['subcommittee_id'] ?? null, 'subject' => $p['subject'],
+                'recipient' => $p['recipient'], 'recipient_agency' => $p['recipient_agency'],
+                'signatories' => json_encode($p['signatories'] ?? []), 'sent_on' => $p['sent_on'] ?? null,
+                'due_on' => $p['due_on'] ?? null, 'response_status' => $p['response_status'],
+                'responded_on' => $p['responded_on'] ?? null, 'summary' => $p['summary'] ?? null,
+                'basis_event_id' => $event->id,
+            ]], ['branch', 'id'], ['subject', 'recipient', 'recipient_agency', 'signatories', 'sent_on', 'due_on', 'response_status', 'responded_on', 'summary', 'basis_event_id']),
+            'party.knowledge_recorded' => $db->table('party_knowledge_entries')->upsert([[
+                'branch' => $branch, 'id' => $event->objectId, 'committee_id' => $p['committee_id'],
+                'category' => $p['category'], 'title' => $p['title'], 'summary' => $p['summary'],
+                'body' => $p['body'], 'tags' => json_encode($p['tags'] ?? []), 'basis_event_id' => $event->id,
+            ]], ['branch', 'id'], ['category', 'title', 'summary', 'body', 'tags', 'basis_event_id']),
             default => null,
         };
     }
